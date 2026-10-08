@@ -23,10 +23,11 @@ final class CleanerViewModel {
     var errorMessage: String?
     var isDeleting = false
 
-    init(photoService: PhotoServicing = PhotoService(), keptStore: KeptStoring = KeptStore(), entitlementStore: EntitlementStore = EntitlementStore(), usageLimiter: UsageLimiter = UsageLimiter(), historyStore: CleanupHistoryStore = CleanupHistoryStore()) {
+    init(photoService: PhotoServicing = PhotoService(), keptStore: KeptStoring = KeptStore(), entitlementStore: EntitlementStore? = nil, usageLimiter: UsageLimiter? = nil, historyStore: CleanupHistoryStore? = nil) {
         self.photoService = photoService; self.keptStore = keptStore
-        self.entitlementStore = entitlementStore; self.usageLimiter = usageLimiter
-        self.historyStore = historyStore
+        self.entitlementStore = entitlementStore ?? EntitlementStore()
+        self.usageLimiter = usageLimiter ?? UsageLimiter()
+        self.historyStore = historyStore ?? CleanupHistoryStore()
     }
 
     var currentItem: ScreenshotItem? { currentIndex < queue.count ? queue[currentIndex] : nil }
