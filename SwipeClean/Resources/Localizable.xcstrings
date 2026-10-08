@@ -851,32 +851,32 @@
     },
     "premium_subtitle": {
       "localizations": {
-        "tr": {
-          "stringUnit": {
-            "value": "Tüm araçları aç ve temizliğe devam et.",
-            "state": "translated"
-          }
-        },
         "en": {
           "stringUnit": {
-            "value": "Unlock all tools and keep your cleanup going.",
-            "state": "translated"
+            "state": "translated",
+            "value": "Unlock every album, videos and large-file sorting."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tüm albümleri, videoları ve boyuta göre sıralamayı aç."
           }
         }
       }
     },
     "premium_subtitle_with_space": {
       "localizations": {
-        "tr": {
-          "stringUnit": {
-            "value": "Şimdiye kadar %@ alan açtın. Sınırsız temizliği aç.",
-            "state": "translated"
-          }
-        },
         "en": {
           "stringUnit": {
-            "value": "You've freed %@ so far. Unlock unlimited cleanup.",
-            "state": "translated"
+            "state": "translated",
+            "value": "You have freed %@. Unlock every album, videos and large-file sorting."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Şimdiye kadar %@ alan açtın. Tüm albümleri, videoları ve boyuta göre sıralamayı aç."
           }
         }
       }
@@ -2269,6 +2269,54 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld öğe temizlendi"
+          }
+        }
+      }
+    },
+    "premium_feature_albums": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean any album: WhatsApp, Instagram and your own"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WhatsApp, Instagram ve kendi albümlerin dahil tüm albümleri temizle"
+          }
+        }
+      }
+    },
+    "premium_feature_videos": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review and clean videos with silent previews"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Videoları sessiz önizlemeyle gözden geçir ve temizle"
+          }
+        }
+      }
+    },
+    "premium_feature_largest": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sort by file size and start with the largest"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dosya boyutuna göre sırala, en büyüklerden başla"
           }
         }
       }
