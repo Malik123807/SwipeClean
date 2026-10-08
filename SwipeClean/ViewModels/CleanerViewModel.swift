@@ -160,8 +160,9 @@ final class CleanerViewModel {
         guard usageLimiter.canSwipe(isPremium: entitlementStore.isPremium) else { screen = .limitReached; return }
         guard let item = currentItem else { screen = .reviewing; return }
         if !entitlementStore.isPremium { usageLimiter.registerSwipe() }
-        decisions.append(DecisionRecord(item: item, decision: decision))
-        undoHistory.append(DecisionRecord(item: item, decision: decision))
+        let record = DecisionRecord(item: item, decision: decision, assetIndex: currentIndex)
+        decisions.append(record)
+        undoHistory.append(record)
         if undoHistory.count > 20 { undoHistory.removeFirst() }
         if decision == .keep { keptStore.keep(item.id) }
         reviewedCount += 1
@@ -174,7 +175,7 @@ final class CleanerViewModel {
         guard let record = undoHistory.popLast() else { return }
         if let index = decisions.lastIndex(where: { $0.item.id == record.item.id && $0.decision == record.decision }) { decisions.remove(at: index) }
         if record.decision == .keep { keptStore.unkeep(record.item.id) }
-        currentIndex = max(0, currentIndex - 1)
+        currentIndex = record.assetIndex
         reviewedCount = max(0, reviewedCount - 1)
         advancePastKeptAssets()
         screen = usageLimiter.canSwipe(isPremium: entitlementStore.isPremium) ? .swiping : .limitReached
