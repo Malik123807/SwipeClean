@@ -9,6 +9,8 @@ Bu klasör, mevcut SwiftUI uygulamasını koruyan ayrı bir Expo / React Native 
 3. Bu klasörde terminal açıp `npm install` çalıştır.
 4. `npx expo start` çalıştır ve terminalde çıkan QR kodu iPhone kamerasıyla okut. Kamera bağlantı bildirimi verince Expo Go ile aç.
 
+Fiziksel iPhone'da Expo SDK 57, Expo CLI ve Expo Go'nun aynı Expo hesabında oturum açmış olmasını ister. Bilgisayarda `npx expo login` çalıştır, Expo Go'da profil simgesinden aynı hesapla giriş yap ve hata ekranındaki **Try Again** düğmesine bas. Hesabın yoksa ücretsiz hesap açabilirsin.
+
 Telefon aynı Wi-Fi ağına bağlı olduğu halde bağlanamazsa tunnel modunu kullanabilirsin. Bunun için bir kez `npm install --global @expo/ngrok` kurup `npx expo start --tunnel` çalıştır.
 
 ## Kapsam ve notlar
