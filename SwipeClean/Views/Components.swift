@@ -41,8 +41,24 @@ struct CardStackView: View {
         GeometryReader { geometry in
             VStack(spacing: 14) {
                 HStack {
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(model.sourceTitle).font(.headline).lineLimit(1)
+                        Text("source_item_count \(model.queue.count)").font(.caption2).foregroundStyle(.secondary)
+                    }
                     ProgressView(value: Double(model.currentIndex), total: Double(max(model.queue.count, 1))).tint(.green)
                     Text(model.progressText).font(.caption.monospacedDigit())
+                    Menu {
+                        ForEach(SortOrder.allCases) { order in
+                            Button {
+                                if order.requiresPremium && !entitlements.isPremium { showPaywall = true }
+                                else { model.changeSortOrder(order); image = nil }
+                            } label: {
+                                if order == model.sortOrder { Label(LocalizedStringKey(order.titleKey), systemImage: "checkmark") }
+                                else { Text(LocalizedStringKey(order.titleKey)) }
+                            }
+                        }
+                    } label: { Image(systemName: "arrow.up.arrow.down").padding(6) }
+                    .accessibilityLabel("sort_order")
                     if entitlements.isPremium {
                         Button { showDateFilter = true } label: {
                             Label(model.selectedDateFilter == nil ? "date_filter" : "date_filter_active", systemImage: "calendar")
