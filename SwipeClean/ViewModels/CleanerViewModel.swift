@@ -5,7 +5,7 @@ import Observation
 @MainActor
 @Observable
 final class CleanerViewModel {
-    enum Screen: Equatable { case permission, loading, swiping, limitReached, reviewing, summary, empty, emptyFiltered }
+    enum Screen: Equatable { case permission, loading, albumPicker, swiping, limitReached, reviewing, summary, empty, emptyFiltered }
 
     private let photoService: PhotoServicing
     private let keptStore: KeptStoring
@@ -16,6 +16,9 @@ final class CleanerViewModel {
     private(set) var queue: [ScreenshotItem] = []
     private(set) var savedScreenshots: [ScreenshotItem] = []
     private(set) var selectedDateFilter: Date?
+    private(set) var activeSource: CleanSource = .screenshots
+    private(set) var sortOrder: SortOrder = .newest
+    private(set) var sourceTitle: String = String(localized: "source_screenshots")
     private(set) var currentIndex = 0
     private(set) var decisions: [DecisionRecord] = []
     private(set) var deletedCount = 0
@@ -40,17 +43,31 @@ final class CleanerViewModel {
     func refresh() async {
         errorMessage = nil
         switch photoService.authorizationStatus() {
-        case .authorized, .limited: loadQueue()
+        case .authorized, .limited: screen = .albumPicker
         case .notDetermined: screen = .permission
         default: screen = .permission
         }
     }
     func requestPermission() async {
         let status = await photoService.requestAuthorization()
-        if status == .authorized || status == .limited { loadQueue() } else { screen = .permission }
+        if status == .authorized || status == .limited { screen = .albumPicker } else { screen = .permission }
+    }
+    func selectSource(_ source: CleanSource, title: String? = nil) {
+        guard !source.requiresPremium || entitlementStore.isPremium else { return }
+        activeSource = source
+        sourceTitle = title ?? String(localized: String.LocalizationValue(source.titleKey))
+        selectedDateFilter = nil
+        sortOrder = .newest
+        loadQueue()
+    }
+    func returnToAlbumPicker() { screen = .albumPicker }
+    func changeSortOrder(_ order: SortOrder) {
+        guard decisions.isEmpty, !order.requiresPremium || entitlementStore.isPremium else { return }
+        sortOrder = order
+        loadQueue()
     }
     private func loadQueue() {
-        let screenshots = photoService.fetchScreenshots()
+        let screenshots = fetchItems(for: activeSource, sort: sortOrder)
         savedScreenshots = screenshots.filter { keptStore.isKept($0.id) }
         let available = screenshots.filter { !keptStore.isKept($0.id) }
         queue = available.filter { item in
@@ -65,7 +82,7 @@ final class CleanerViewModel {
     func applyDateFilter(_ date: Date?) {
         guard entitlementStore.isPremium, decisions.isEmpty else { return }
         selectedDateFilter = date.map { Calendar.current.startOfDay(for: $0) }
-        let available = photoService.fetchScreenshots().filter { !keptStore.isKept($0.id) }
+        let available = fetchItems(for: activeSource, sort: sortOrder).filter { !keptStore.isKept($0.id) }
         queue = available.filter { item in
             guard let selectedDateFilter, let creationDate = item.creationDate else { return selectedDateFilter == nil }
             return Calendar.current.isDate(creationDate, inSameDayAs: selectedDateFilter)
@@ -76,6 +93,18 @@ final class CleanerViewModel {
     func refreshSavedScreenshots() {
         guard entitlementStore.isPremium else { return }
         savedScreenshots = photoService.fetchScreenshots().filter { keptStore.isKept($0.id) }
+    }
+    private func fetchItems(for source: CleanSource, sort: SortOrder) -> [ScreenshotItem] {
+        let result = photoService.fetchAssets(for: source, sort: sort)
+        var items: [ScreenshotItem] = []
+        items.reserveCapacity(min(result.count, sort == .largest ? 500 : result.count))
+        result.enumerateObjects { asset, _, stop in
+            let size = (PHAssetResource.assetResources(for: asset).first?.value(forKey: "fileSize") as? NSNumber)?.int64Value ?? 0
+            items.append(ScreenshotItem(id: asset.localIdentifier, asset: asset, creationDate: asset.creationDate, sizeBytes: size))
+            if sort == .largest && items.count == 500 { stop.pointee = true }
+        }
+        if sort == .largest { items.sort { $0.sizeBytes > $1.sizeBytes } }
+        return items
     }
     func removeFromSaved(_ item: ScreenshotItem) {
         guard entitlementStore.isPremium else { return }
