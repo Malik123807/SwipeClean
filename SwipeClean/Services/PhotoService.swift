@@ -28,8 +28,8 @@ enum PhotoServiceError: LocalizedError {
 
     var errorDescription: String? {
         switch self {
-        case .albumUnavailable: String(localized: "album_unavailable")
-        case .albumDoesNotAllowRemoval: String(localized: "album_remove_unsupported")
+        case .albumUnavailable: return String(localized: "album_unavailable")
+        case .albumDoesNotAllowRemoval: return String(localized: "album_remove_unsupported")
         }
     }
 }
