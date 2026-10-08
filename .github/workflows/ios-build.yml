@@ -17,16 +17,20 @@ jobs:
         run: xcodebuild -version
 
       - name: Build for iOS without code signing
-        run: >-
-          xcodebuild
-          -quiet
-          -project SwipeClean.xcodeproj
-          -scheme SwipeClean
-          -sdk iphoneos
-          -configuration Debug
-          -derivedDataPath build/DerivedData
-          CODE_SIGNING_ALLOWED=NO
-          build
+        shell: bash
+        run: |
+          set +e
+          xcodebuild -quiet \
+            -project SwipeClean.xcodeproj \
+            -scheme SwipeClean \
+            -sdk iphoneos \
+            -configuration Debug \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            build > build.log 2>&1
+          build_status=$?
+          grep -E 'error:|warning:|BUILD (SUCCEEDED|FAILED)' build.log | tail -n 100 || true
+          exit "$build_status"
 
       - name: Package app bundle
         run: ditto -c -k --sequesterRsrc --keepParent build/DerivedData/Build/Products/Debug-iphoneos/SwipeClean.app SwipeClean-unsigned-ios.zip
