@@ -158,7 +158,7 @@ struct ReviewDeleteView: View {
                         .font(.caption).foregroundStyle(.secondary).multilineTextAlignment(.center).padding(.horizontal)
                     ScrollView { LazyVGrid(columns: columns, spacing: 8) {
                         ForEach(model.deleteItems) { item in
-                            ReviewThumbnail(item: item).onTapGesture { previewItem = item }.overlay(alignment: .topTrailing) {
+                            ReviewThumbnail(item: item) { previewItem = item }.overlay(alignment: .topTrailing) {
                                 Button { model.removeFromDelete(item) } label: { Image(systemName: "minus.circle.fill").foregroundStyle(.red, .white).font(.title2) }.padding(4).accessibilityLabel("remove_from_delete")
                             }
                         }
@@ -192,10 +192,14 @@ struct ReviewDeleteView: View {
 
 struct ReviewThumbnail: View {
     let item: ScreenshotItem
+    let openPreview: () -> Void
     @State private var image: UIImage?
     var body: some View {
-        Group { if let image { Image(uiImage: image).resizable().scaledToFill() } else { Color.gray.opacity(0.15).overlay(ProgressView()) } }
-            .frame(height: 110).clipped().clipShape(RoundedRectangle(cornerRadius: 10))
+        Button(action: openPreview) {
+            Group { if let image { Image(uiImage: image).resizable().scaledToFill() } else { Color.gray.opacity(0.15).overlay(ProgressView()) } }
+                .frame(height: 110).clipped().clipShape(RoundedRectangle(cornerRadius: 10))
+        }
+        .buttonStyle(.plain)
             .task { image = await PhotoService().loadImage(for: item.asset, targetSize: CGSize(width: 220, height: 220)) }
     }
 }
