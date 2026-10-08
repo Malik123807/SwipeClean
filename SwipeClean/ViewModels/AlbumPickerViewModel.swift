@@ -16,6 +16,9 @@ final class AlbumPickerViewModel {
     init(photoService: AlbumListingServicing, isPremium: @escaping () -> Bool) {
         self.photoService = photoService
         self.premiumCheck = isPremium
+        photoService.observeLibraryChanges { [weak self] in
+            Task { @MainActor [weak self] in await self?.load() }
+        }
     }
 
     var isPremium: Bool { premiumCheck() }
@@ -29,6 +32,7 @@ final class AlbumPickerViewModel {
         errorMessage = nil
         defer { isLoading = false }
         isLimitedAccess = photoService.authorizationStatus() == .limited
+        failedSizeIDs.removeAll()
         albums = await photoService.fetchAlbumSummaries()
     }
 
