@@ -1,0 +1,10 @@
+node_modules/
+.npm-cache/
+.expo/
+dist/
+web-build/
+*.jks
+*.p8
+*.p12
+*.mobileprovision
+
