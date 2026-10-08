@@ -12,7 +12,7 @@ struct SavedScreenshotsView: View {
                 } else {
                     List(model.savedScreenshots) { item in
                         HStack(spacing: 12) {
-                            ReviewThumbnail(item: item).frame(width: 54, height: 68)
+                            ReviewThumbnail(item: item) { }.frame(width: 54, height: 68)
                             VStack(alignment: .leading, spacing: 4) {
                                 Text(item.creationDate?.formatted(date: .abbreviated, time: .omitted) ?? String(localized: "date_unknown"))
                                     .font(.subheadline)
