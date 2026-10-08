@@ -60,7 +60,7 @@ struct RootView: View {
         .alert("error_title", isPresented: Binding(get: { model.errorMessage != nil }, set: { if !$0 { model.errorMessage = nil } })) {
             Button("ok", role: .cancel) { model.errorMessage = nil }
         } message: { Text(model.errorMessage ?? "") }
-        .task { await model.refresh(); if model.screen == .albumPicker { await albumPicker.load() } }
+        .task { await model.refresh() }
         .onChange(of: model.screen) { _, screen in if screen == .albumPicker { Task { await albumPicker.load() } } }
         .onChange(of: scenePhase) { _, phase in if phase == .active { Task { await model.refreshOnForeground(); if model.screen == .albumPicker { await albumPicker.load() } } } }
     }
