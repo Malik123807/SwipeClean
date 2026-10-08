@@ -81,7 +81,7 @@ struct CardStackView: View {
                         .frame(maxWidth: .infinity, maxHeight: .infinity)
                         .offset(x: drag.width, y: drag.height * 0.15)
                         .rotationEffect(.degrees(Double(drag.width / 22)))
-                        .gesture(DragGesture().onChanged { drag = $0.translation }
+                        .simultaneousGesture(DragGesture().onChanged { drag = $0.translation }
                             .onEnded { value in
                                 let threshold = geometry.size.width * 0.3
                                 if value.translation.width > threshold { decide(.keep) }
