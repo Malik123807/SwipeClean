@@ -643,16 +643,16 @@
     },
     "premium_feature_unlimited": {
       "localizations": {
-        "tr": {
-          "stringUnit": {
-            "value": "Sınırsız ekran görüntüsü temizliği",
-            "state": "translated"
-          }
-        },
         "en": {
           "stringUnit": {
-            "value": "Unlimited screenshot cleanup",
-            "state": "translated"
+            "state": "translated",
+            "value": "Unlimited swipe cleanup"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sınırsız kaydırarak temizleme"
           }
         }
       }
