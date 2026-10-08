@@ -100,7 +100,7 @@ export default function App() {
       let page = await MediaLibraryLegacy.getAssetsAsync({
         first: 1000,
         mediaType: MediaLibraryLegacy.MediaType.photo,
-        mediaSubtypes: [MediaLibraryLegacy.MediaSubtype.screenshot],
+        mediaSubtypes: ['screenshot'],
         sortBy: [[MediaLibraryLegacy.SortBy.creationTime, false]],
       });
       const ordered = [...page.assets];
@@ -109,7 +109,7 @@ export default function App() {
           first: 1000,
           after: page.endCursor,
           mediaType: MediaLibraryLegacy.MediaType.photo,
-          mediaSubtypes: [MediaLibraryLegacy.MediaSubtype.screenshot],
+          mediaSubtypes: ['screenshot'],
           sortBy: [[MediaLibraryLegacy.SortBy.creationTime, false]],
         });
         ordered.push(...page.assets);
