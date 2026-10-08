@@ -61,7 +61,6 @@ struct AlbumPickerView: View {
                 albumAwaitingConfirmation = nil
             }
         } message: { Text("album_safety_message") }
-        .task { if model.albums.isEmpty { await model.load() } }
     }
 
     private func open(_ album: AlbumSummary) {
