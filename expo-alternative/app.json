@@ -4,7 +4,11 @@
     "slug": "swipeclean-expo",
     "version": "1.0.0",
     "orientation": "portrait",
-    "userInterfaceStyle": "automatic",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.malik.swipeclean.expo",
+      "permissions": ["READ_MEDIA_IMAGES", "READ_MEDIA_VISUAL_USER_SELECTED"]
+    },
     "ios": {
       "supportsTablet": false,
       "bundleIdentifier": "com.malik.swipeclean.expo",

@@ -1,17 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme LastUpgradeVersion="1500" version="1.7">
-   <BuildAction parallelizeBuildables="YES" buildImplicitDependencies="YES">
-      <BuildActionEntries>
-         <BuildActionEntry buildForTesting="YES" buildForRunning="YES" buildForProfiling="YES" buildForArchiving="YES" buildForAnalyzing="YES">
-            <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="A005" BuildableName="SwipeClean.app" BlueprintName="SwipeClean" ReferencedContainer="container:SwipeClean.xcodeproj" />
-         </BuildActionEntry>
-      </BuildActionEntries>
-   </BuildAction>
-   <TestAction buildConfiguration="Debug" selectedDebuggerIdentifier="Xcode.DebuggerFoundation.Debugger" selectedLauncherIdentifier="Xcode.DebuggerFoundation.Launcher" shouldUseLaunchSchemeArgsEnv="YES" />
-   <LaunchAction buildConfiguration="Debug" selectedDebuggerIdentifier="Xcode.Debugger.Debugger" selectedLauncherIdentifier="Xcode.Debugger.Debugger" launchStyle="0" useCustomWorkingDirectory="NO" ignoresPersistentStateOnLaunch="NO" debugDocumentVersioning="YES" debugServiceExtension="internal" allowLocationSimulation="YES">
-      <BuildableProductRunnable runnableDebuggingMode="0"><BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="A005" BuildableName="SwipeClean.app" BlueprintName="SwipeClean" ReferencedContainer="container:SwipeClean.xcodeproj" /></BuildableProductRunnable>
-   </LaunchAction>
-   <ProfileAction buildConfiguration="Release" shouldUseLaunchSchemeArgsEnv="YES" savedToolIdentifier="" useCustomWorkingDirectory="NO" debugDocumentVersioning="YES"><BuildableProductRunnable runnableDebuggingMode="0"><BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="A005" BuildableName="SwipeClean.app" BlueprintName="SwipeClean" ReferencedContainer="container:SwipeClean.xcodeproj" /></BuildableProductRunnable></ProfileAction>
-   <AnalyzeAction buildConfiguration="Debug" />
-   <ArchiveAction buildConfiguration="Release" revealArchiveInOrganizer="YES" />
+  <BuildAction parallelizeBuildables="YES" buildImplicitDependencies="YES">
+    <BuildActionEntries>
+      <BuildActionEntry buildForTesting="YES" buildForRunning="YES" buildForProfiling="YES" buildForArchiving="YES" buildForAnalyzing="YES">
+        <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="A005" BuildableName="SwipeClean.app" BlueprintName="SwipeClean" ReferencedContainer="container:SwipeClean.xcodeproj" />
+      </BuildActionEntry>
+    </BuildActionEntries>
+  </BuildAction>
+  <TestAction buildConfiguration="Debug" selectedDebuggerIdentifier="Xcode.DebuggerFoundation.Debugger" selectedLauncherIdentifier="Xcode.DebuggerFoundation.Launcher" shouldUseLaunchSchemeArgsEnv="YES">
+    <Testables>
+      <TestableReference skipped="NO" parallelizable="YES">
+        <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="C001" BuildableName="SwipeCleanTests.xctest" BlueprintName="SwipeCleanTests" ReferencedContainer="container:SwipeClean.xcodeproj" />
+      </TestableReference>
+    </Testables>
+    <StoreKitConfigurationFileReference identifier="container:SwipeClean/Resources/Products.storekit" />
+  </TestAction>
+  <LaunchAction buildConfiguration="Debug" selectedDebuggerIdentifier="Xcode.Debugger.Debugger" selectedLauncherIdentifier="Xcode.Debugger.Launcher" launchStyle="0" useCustomWorkingDirectory="NO" ignoresPersistentStateOnLaunch="NO" debugDocumentVersioning="YES" debugServiceExtension="internal" allowLocationSimulation="YES">
+    <StoreKitConfigurationFileReference identifier="container:SwipeClean/Resources/Products.storekit" />
+  </LaunchAction>
+  <ProfileAction buildConfiguration="Release" shouldUseLaunchSchemeArgsEnv="YES" savedToolIdentifier="" useCustomWorkingDirectory="NO" debugDocumentVersioning="YES">
+    <BuildableProductRunnable runnableDebuggingMode="0"><BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="A005" BuildableName="SwipeClean.app" BlueprintName="SwipeClean" ReferencedContainer="container:SwipeClean.xcodeproj" /></BuildableProductRunnable>
+  </ProfileAction>
+  <AnalyzeAction buildConfiguration="Debug" />
+  <ArchiveAction buildConfiguration="Release" revealArchiveInOrganizer="YES" />
 </Scheme>
+

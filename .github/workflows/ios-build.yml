@@ -32,6 +32,16 @@ jobs:
           grep -E 'error:|warning:|BUILD (SUCCEEDED|FAILED)' build.log | tail -n 100 || true
           exit "$build_status"
 
+      - name: Run StoreKit and usage limiter unit tests
+        shell: bash
+        run: |
+          xcodebuild -quiet \
+            -project SwipeClean.xcodeproj \
+            -scheme SwipeClean \
+            -destination 'platform=iOS Simulator,name=iPhone 16' \
+            CODE_SIGNING_ALLOWED=NO \
+            test
+
       - name: Package app bundle
         run: ditto -c -k --sequesterRsrc --keepParent build/DerivedData/Build/Products/Debug-iphoneos/SwipeClean.app SwipeClean-unsigned-ios.zip
 

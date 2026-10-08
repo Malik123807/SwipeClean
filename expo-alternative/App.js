@@ -12,6 +12,7 @@ import {
   FlatList,
   Linking,
   PanResponder,
+  Platform,
   SafeAreaView,
   StatusBar,
   StyleSheet,
@@ -29,7 +30,7 @@ const STRINGS = {
     allow: 'Fotoğraflara izin ver', settings: 'Ayarları aç', limited: 'Sınırlı erişim açık', edit: 'Fotoğraf seçimini düzenle',
     loading: 'Ekran görüntüleri yükleniyor…', emptyTitle: 'Galerin tertemiz ✨', emptyBody: 'Erişilebilir ekran görüntüsü bulunamadı.',
     refresh: 'Yenile', progress: 'İncelenen', selected: 'Silinecek', keep: 'SAKLA', delete: 'SİL', undo: 'Geri al', finish: 'Bitir',
-    noDate: 'Tarih bilinmiyor', review: 'Silmeden önce gözden geçir', reviewBody: 'Silme işlemi iOS onay penceresini açar. Silinenler Son Silinenler albümüne taşınır.',
+    noDate: 'Tarih bilinmiyor', review: 'Son bir kez gözden geçir', reviewBody: Platform.OS === 'ios' ? 'Devam ettiğinde iOS silme onayı gösterecek.' : 'Devam ettiğinde Android fotoğraf silme onayı gösterecek.',
     back: 'Kartlara dön', remove: 'Listeden çıkar', deleteCount: 'Sil', emptyDelete: 'Silmek için seçtiğin ekran görüntüsü yok.',
     confirmTitle: 'Ekran görüntüleri silinsin mi?', confirmBody: 'iOS bir kez daha onay isteyecek.', cancel: 'Vazgeç', confirm: 'Devam et',
     summary: 'Temizlik tamamlandı', summaryBody: 'Ekran görüntüsü silindi', done: 'Bitti', deleteError: 'Silme tamamlanmadı. Fotoğraf iznini kontrol edip tekrar dene.',
@@ -41,7 +42,7 @@ const STRINGS = {
     allow: 'Allow photo access', settings: 'Open Settings', limited: 'Limited access is on', edit: 'Edit photo selection',
     loading: 'Loading screenshots…', emptyTitle: 'Your gallery is clear ✨', emptyBody: 'No accessible screenshots were found.',
     refresh: 'Refresh', progress: 'Reviewed', selected: 'To delete', keep: 'KEEP', delete: 'DELETE', undo: 'Undo', finish: 'Finish',
-    noDate: 'Date unavailable', review: 'Review before deleting', reviewBody: 'iOS will ask you to confirm. Deleted items move to Recently Deleted.',
+    noDate: 'Date unavailable', review: 'Review before deleting', reviewBody: Platform.OS === 'ios' ? 'iOS will ask you to confirm before deleting.' : 'Android will ask you to confirm before deleting.',
     back: 'Back to cards', remove: 'Remove from list', deleteCount: 'Delete', emptyDelete: 'No screenshots selected for deletion.',
     confirmTitle: 'Delete screenshots?', confirmBody: 'iOS will ask for one more confirmation.', cancel: 'Cancel', confirm: 'Continue',
     summary: 'Cleanup complete', summaryBody: 'screenshots deleted', done: 'Done', deleteError: 'Deletion did not finish. Check photo access and try again.',
@@ -97,10 +98,24 @@ export default function App() {
       const savedIds = new Set(saved ? JSON.parse(saved) : []);
       setKeptIds(savedIds);
 
+      let album;
+      if (Platform.OS === 'android') {
+        const albums = await MediaLibraryLegacy.getAlbumsAsync();
+        album = albums.find(entry => /screenshots?/i.test(entry.title));
+        if (!album) {
+          if (token === loadToken.current) {
+            setItems([]);
+            setIndex(0);
+            setPhase('empty');
+          }
+          return;
+        }
+      }
       let page = await MediaLibraryLegacy.getAssetsAsync({
         first: 1000,
+        ...(album ? { album } : {}),
         mediaType: MediaLibraryLegacy.MediaType.photo,
-        mediaSubtypes: ['screenshot'],
+        ...(Platform.OS === 'ios' ? { mediaSubtypes: ['screenshot'] } : { resolveWithFullInfo: true }),
         sortBy: [[MediaLibraryLegacy.SortBy.creationTime, false]],
       });
       const ordered = [...page.assets];
@@ -108,8 +123,9 @@ export default function App() {
         page = await MediaLibraryLegacy.getAssetsAsync({
           first: 1000,
           after: page.endCursor,
+          ...(album ? { album } : {}),
           mediaType: MediaLibraryLegacy.MediaType.photo,
-          mediaSubtypes: ['screenshot'],
+          ...(Platform.OS === 'ios' ? { mediaSubtypes: ['screenshot'] } : { resolveWithFullInfo: true }),
           sortBy: [[MediaLibraryLegacy.SortBy.creationTime, false]],
         });
         ordered.push(...page.assets);
@@ -248,9 +264,9 @@ export default function App() {
 
   return (
     <SafeAreaView style={styles.safe}>
-      <StatusBar barStyle="dark-content" />
+      <StatusBar barStyle="light-content" backgroundColor="#111110" />
       <View style={styles.header}>
-        <View><Text style={styles.brand}>{t.title}</Text><Text style={styles.subtitle}>{t.subtitle}</Text></View>
+        <View style={styles.brandBlock}><View style={styles.brandMark}><Text style={styles.brandSpark}>✳</Text></View><View><Text style={styles.brand}>{t.title}</Text><Text style={styles.subtitle}>{t.subtitle}</Text></View></View>
         <TouchableOpacity accessibilityRole="button" onPress={() => setLanguage(language === 'tr' ? 'en' : 'tr')} style={styles.languageButton}>
           <Text style={styles.languageText}>{t.language}</Text>
         </TouchableOpacity>
@@ -271,17 +287,17 @@ export default function App() {
           <Text style={styles.counter}>{progress}</Text>
         </View>
         <View style={styles.infoRow}>
-          <Text style={styles.infoText}>{t.selected}: {deleteIds.size}</Text>
-          <Text style={styles.sizeNotice}>{t.sizeUnavailable}</Text>
+          <View style={styles.selectionPill}><View style={styles.selectionDot} /><Text style={styles.infoText}>{t.selected}: {deleteIds.size}</Text></View>
+          <Text style={styles.sizeNotice}>{progress}</Text>
         </View>
         <View style={styles.cardStage}>
           <Animated.View {...panResponder.panHandlers} style={[styles.card, {
             transform: [{ translateX: position.x }, { translateY: position.y }, { rotate: cardRotate }],
           }]}>
-            <Image source={{ uri: current.asset.id }} style={styles.photo} contentFit="contain" transition={120} />
+            <Image source={{ uri: current.asset.uri }} style={styles.photo} contentFit="contain" transition={120} />
             <Animated.View pointerEvents="none" style={[styles.stamp, styles.keepStamp, { opacity: keepOpacity }]}><Text style={styles.keepStampText}>{t.keep}</Text></Animated.View>
             <Animated.View pointerEvents="none" style={[styles.stamp, styles.deleteStamp, { opacity: deleteOpacity }]}><Text style={styles.deleteStampText}>{t.delete}</Text></Animated.View>
-            <View style={styles.datePill}><Text style={styles.dateText}>{formatDate(current.created, language)}</Text></View>
+            <View style={styles.datePill}><Text style={styles.dateText}>{formatDate(current.created, language)}</Text><Text style={styles.cardHint}>  ·  {index + 1} / {items.length}</Text></View>
           </Animated.View>
         </View>
         <View style={styles.actionRow}>
@@ -315,7 +331,7 @@ export default function App() {
             numColumns={3}
             contentContainerStyle={styles.grid}
             renderItem={({ item }) => <View style={styles.thumbCell}>
-              <Image source={{ uri: item.asset.id }} style={styles.thumb} contentFit="cover" />
+              <Image source={{ uri: item.asset.uri }} style={styles.thumb} contentFit="cover" />
               <TouchableOpacity accessibilityLabel={t.remove} onPress={() => setDeleteIds(ids => { const next = new Set(ids); next.delete(item.asset.id); return next; })} style={styles.removeBadge}>
                 <Text style={styles.removeBadgeText}>−</Text>
               </TouchableOpacity>
@@ -340,54 +356,59 @@ export default function App() {
 }
 
 const styles = StyleSheet.create({
-  safe: { flex: 1, backgroundColor: '#f7f7f2' },
-  header: { paddingHorizontal: 22, paddingTop: 12, paddingBottom: 8, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
-  brand: { color: '#18372b', fontSize: 26, fontWeight: '800', letterSpacing: -0.6 },
-  subtitle: { color: '#79867d', fontSize: 12, marginTop: 2 },
-  languageButton: { paddingHorizontal: 13, paddingVertical: 8, backgroundColor: '#e8eee7', borderRadius: 14 },
-  languageText: { color: '#345e47', fontWeight: '800', fontSize: 12 },
+  safe: { flex: 1, backgroundColor: '#111110' },
+  header: { paddingHorizontal: 24, paddingTop: 18, paddingBottom: 14, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  brandBlock: { flexDirection: 'row', alignItems: 'center', gap: 12 },
+  brandMark: { width: 42, height: 42, borderRadius: 21, alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: '#353432' },
+  brandSpark: { color: '#e98769', fontSize: 25, lineHeight: 29 },
+  brand: { color: '#f0eee8', fontSize: 22, fontWeight: '600', letterSpacing: -0.4 },
+  subtitle: { color: '#8a8983', fontSize: 11, marginTop: 3 },
+  languageButton: { paddingHorizontal: 14, paddingVertical: 10, backgroundColor: '#1a1a19', borderRadius: 22, borderWidth: 1, borderColor: '#333331' },
+  languageText: { color: '#dedbd2', fontWeight: '700', fontSize: 11 },
   center: { flex: 1, alignItems: 'center', justifyContent: 'center', padding: 28, gap: 14 },
-  emoji: { fontSize: 48, marginBottom: 4 },
-  pageTitle: { color: '#18372b', fontSize: 23, fontWeight: '800', textAlign: 'center', marginTop: 12 },
-  bodyText: { color: '#6f7972', textAlign: 'center', fontSize: 15, lineHeight: 22, marginVertical: 8, maxWidth: 330 },
-  muted: { color: '#818a83', fontSize: 14, textAlign: 'center', marginTop: 10 },
-  button: { minHeight: 46, paddingHorizontal: 16, paddingVertical: 12, borderRadius: 16, backgroundColor: '#e9ece8', alignItems: 'center', justifyContent: 'center' },
-  compactButton: { minHeight: 42, paddingHorizontal: 12 },
-  greenButton: { backgroundColor: '#dceade' },
-  redButton: { backgroundColor: '#f7e2de' },
-  disabledButton: { opacity: 0.42 },
-  buttonText: { color: '#35453b', fontSize: 13, fontWeight: '700' },
-  strongButtonText: { color: '#173c29' },
-  deckArea: { flex: 1, paddingHorizontal: 18, paddingBottom: 10 },
-  statsRow: { flexDirection: 'row', alignItems: 'center', gap: 12, marginTop: 8 },
-  progressTrack: { flex: 1, height: 6, borderRadius: 3, backgroundColor: '#e1e6e0', overflow: 'hidden' },
-  progressFill: { height: '100%', backgroundColor: '#6d9d78', borderRadius: 3 },
-  counter: { fontVariant: ['tabular-nums'], fontWeight: '700', color: '#4e6053', fontSize: 12 },
-  infoRow: { minHeight: 34, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
-  infoText: { color: '#526158', fontSize: 12, fontWeight: '700' },
-  sizeNotice: { color: '#a0a8a0', fontSize: 9, maxWidth: 155, textAlign: 'right' },
-  cardStage: { flex: 1, justifyContent: 'center', paddingVertical: 7 },
-  card: { flex: 1, maxHeight: SCREEN_HEIGHT * 0.66, backgroundColor: '#fff', borderRadius: 26, overflow: 'hidden', borderWidth: 1, borderColor: '#eceee9', shadowColor: '#20392c', shadowOpacity: 0.12, shadowRadius: 16, shadowOffset: { width: 0, height: 8 }, elevation: 5 },
-  photo: { flex: 1, width: '100%', backgroundColor: '#f0f1ed' },
-  stamp: { position: 'absolute', top: 24, borderWidth: 4, borderRadius: 9, padding: 8, transform: [{ rotate: '-12deg' }] },
-  keepStamp: { left: 18, borderColor: '#4b9a61' },
-  deleteStamp: { right: 18, borderColor: '#d85b4e', transform: [{ rotate: '12deg' }] },
-  keepStampText: { fontWeight: '900', fontSize: 22, color: '#4b9a61' },
-  deleteStampText: { fontWeight: '900', fontSize: 22, color: '#d85b4e' },
-  datePill: { position: 'absolute', bottom: 12, left: 12, paddingHorizontal: 11, paddingVertical: 7, borderRadius: 12, backgroundColor: 'rgba(255,255,255,0.88)' },
-  dateText: { color: '#506057', fontSize: 11, fontWeight: '600' },
-  actionRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 8, paddingTop: 8 },
-  footerRow: { minHeight: 48, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
-  linkText: { color: '#487a57', fontWeight: '700', fontSize: 12 },
-  reviewArea: { flex: 1, paddingHorizontal: 18, paddingTop: 12, paddingBottom: 10 },
+  emoji: { fontSize: 42, color: '#e98769', marginBottom: 4 },
+  pageTitle: { color: '#f0eee8', fontSize: 23, fontWeight: '600', textAlign: 'center', marginTop: 12 },
+  bodyText: { color: '#a09e97', textAlign: 'center', fontSize: 14, lineHeight: 21, marginVertical: 8, maxWidth: 330 },
+  muted: { color: '#8a8983', fontSize: 13, textAlign: 'center', marginTop: 10 },
+  button: { minHeight: 48, paddingHorizontal: 19, paddingVertical: 13, borderRadius: 24, backgroundColor: '#242423', borderWidth: 1, borderColor: '#393937', alignItems: 'center', justifyContent: 'center' },
+  compactButton: { minHeight: 44, paddingHorizontal: 16 },
+  greenButton: { backgroundColor: '#e98769', borderColor: '#e98769' },
+  redButton: { backgroundColor: '#25211f', borderColor: '#75483c' },
+  disabledButton: { opacity: 0.38 },
+  buttonText: { color: '#e6e3dc', fontSize: 13, fontWeight: '600' },
+  strongButtonText: { color: '#161413' },
+  deckArea: { flex: 1, paddingHorizontal: 22, paddingBottom: 14 },
+  statsRow: { flexDirection: 'row', alignItems: 'center', gap: 13, marginTop: 8 },
+  progressTrack: { flex: 1, height: 3, borderRadius: 2, backgroundColor: '#333331', overflow: 'hidden' },
+  progressFill: { height: '100%', backgroundColor: '#e98769', borderRadius: 2 },
+  counter: { fontVariant: ['tabular-nums'], fontWeight: '600', color: '#e5e2da', fontSize: 12 },
+  infoRow: { minHeight: 48, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  selectionPill: { flexDirection: 'row', alignItems: 'center', gap: 8, backgroundColor: '#1c1c1b', paddingHorizontal: 12, paddingVertical: 8, borderRadius: 18 },
+  selectionDot: { width: 7, height: 7, borderRadius: 4, backgroundColor: '#e98769' },
+  infoText: { color: '#dedbd2', fontSize: 12, fontWeight: '600' },
+  sizeNotice: { color: '#85847e', fontSize: 11, textAlign: 'right' },
+  cardStage: { flex: 1, justifyContent: 'center', paddingVertical: 10 },
+  card: { flex: 1, maxHeight: SCREEN_HEIGHT * 0.68, backgroundColor: '#1b1b1a', borderRadius: 28, overflow: 'hidden', borderWidth: 1, borderColor: '#343432' },
+  photo: { flex: 1, width: '100%', backgroundColor: '#1b1b1a' },
+  stamp: { position: 'absolute', top: 24, borderWidth: 2, borderRadius: 9, padding: 8, transform: [{ rotate: '-12deg' }] },
+  keepStamp: { left: 18, borderColor: '#92aa91' },
+  deleteStamp: { right: 18, borderColor: '#e98769', transform: [{ rotate: '12deg' }] },
+  keepStampText: { fontWeight: '800', fontSize: 20, color: '#b7c9b2' },
+  deleteStampText: { fontWeight: '800', fontSize: 20, color: '#e98769' },
+  datePill: { position: 'absolute', bottom: 13, left: 13, flexDirection: 'row', paddingHorizontal: 12, paddingVertical: 8, borderRadius: 18, backgroundColor: 'rgba(17,17,16,0.86)' },
+  dateText: { color: '#e9e6df', fontSize: 11, fontWeight: '600' },
+  cardHint: { color: '#a09e97', fontSize: 11 },
+  actionRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 8, paddingTop: 9 },
+  footerRow: { minHeight: 52, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
+  linkText: { color: '#e98769', fontWeight: '600', fontSize: 12 },
+  reviewArea: { flex: 1, paddingHorizontal: 22, paddingTop: 16, paddingBottom: 12 },
   grid: { paddingTop: 16, paddingBottom: 12 },
   thumbCell: { flex: 1 / 3, aspectRatio: 0.72, padding: 4, position: 'relative' },
-  thumb: { flex: 1, width: '100%', borderRadius: 12, backgroundColor: '#e8e9e4' },
-  removeBadge: { position: 'absolute', top: 7, right: 7, width: 25, height: 25, borderRadius: 13, backgroundColor: '#d7584d', alignItems: 'center', justifyContent: 'center', borderColor: '#fff', borderWidth: 1 },
-  removeBadgeText: { color: '#fff', fontSize: 19, lineHeight: 21, fontWeight: '700' },
+  thumb: { flex: 1, width: '100%', borderRadius: 13, backgroundColor: '#242423' },
+  removeBadge: { position: 'absolute', top: 7, right: 7, width: 25, height: 25, borderRadius: 13, backgroundColor: '#e98769', alignItems: 'center', justifyContent: 'center', borderColor: '#111110', borderWidth: 1 },
+  removeBadgeText: { color: '#161413', fontSize: 19, lineHeight: 21, fontWeight: '700' },
   reviewEmpty: { flex: 1, alignItems: 'center', justifyContent: 'center' },
   reviewActions: { flexDirection: 'row', justifyContent: 'space-between', gap: 10, paddingVertical: 8 },
-  summaryCount: { fontSize: 56, color: '#4d8660', fontWeight: '900' },
-  busyOverlay: { ...StyleSheet.absoluteFillObject, backgroundColor: 'rgba(17,37,27,0.18)', justifyContent: 'center', alignItems: 'center' },
+  summaryCount: { fontSize: 56, color: '#e98769', fontWeight: '700' },
+  busyOverlay: { ...StyleSheet.absoluteFillObject, backgroundColor: 'rgba(0,0,0,0.48)', justifyContent: 'center', alignItems: 'center' },
 });
-

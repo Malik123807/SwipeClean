@@ -30,9 +30,12 @@ struct PhotosSettingsButton: View {
 
 struct CardStackView: View {
     @Bindable var model: CleanerViewModel
+    @Environment(EntitlementStore.self) private var entitlements
     @State private var drag: CGSize = .zero
     @State private var image: UIImage?
     @State private var showUndo = false
+    @State private var showDateFilter = false
+    @State private var showPaywall = false
 
     var body: some View {
         GeometryReader { geometry in
@@ -40,6 +43,16 @@ struct CardStackView: View {
                 HStack {
                     ProgressView(value: Double(model.currentIndex), total: Double(max(model.queue.count, 1))).tint(.green)
                     Text(model.progressText).font(.caption.monospacedDigit())
+                    if entitlements.isPremium {
+                        Button { showDateFilter = true } label: {
+                            Label(model.selectedDateFilter == nil ? "date_filter" : "date_filter_active", systemImage: "calendar")
+                                .labelStyle(.iconOnly)
+                        }
+                        .accessibilityLabel(model.selectedDateFilter == nil ? Text("date_filter") : Text("date_filter_active"))
+                        .disabled(!model.canChangeDateFilter())
+                    } else {
+                        Button { showPaywall = true } label: { PremiumBadge() }
+                    }
                 }.padding(.horizontal)
                 HStack { Text("\(String(localized: "to_delete")): \(model.deleteItems.count) · \(formatBytes(model.deleteBytes))").font(.caption); Spacer() }
                     .padding(.horizontal)
@@ -74,6 +87,10 @@ struct CardStackView: View {
             }
             .padding(.top, 12)
         }
+        .sheet(isPresented: $showDateFilter) {
+            DateFilterSheet(initialDate: model.selectedDateFilter) { model.applyDateFilter($0) }
+        }
+        .sheet(isPresented: $showPaywall) { PaywallView(freedBytes: model.historyStore.totalFreedBytes) }
     }
     private func decide(_ decision: SwipeDecision) {
         UIImpactFeedbackGenerator(style: .medium).impactOccurred()
@@ -106,8 +123,7 @@ struct ReviewDeleteView: View {
     @Bindable var model: CleanerViewModel
     private let columns = [GridItem(.adaptive(minimum: 90), spacing: 8)]
     var body: some View {
-        NavigationStack {
-            VStack {
+        VStack {
                 if model.deleteItems.isEmpty { ContentUnavailableView("nothing_to_delete", systemImage: "checkmark.circle") }
                 else {
                     Text("review_warning").font(.subheadline).foregroundStyle(.secondary).padding()
@@ -125,8 +141,7 @@ struct ReviewDeleteView: View {
                         .buttonStyle(.borderedProminent).tint(.red).disabled(model.deleteItems.isEmpty || model.isDeleting)
                 }.padding()
                 Text("recently_deleted_note").font(.caption).foregroundStyle(.secondary).padding(.bottom, 8)
-            }.navigationTitle("review_title")
-        }
+        }.navigationTitle("review_title")
     }
 }
 
@@ -142,14 +157,40 @@ struct ReviewThumbnail: View {
 
 struct SummaryView: View {
     @Bindable var model: CleanerViewModel
+    let openPremium: () -> Void
     var body: some View {
         VStack(spacing: 18) {
             Image(systemName: "checkmark.circle.fill").font(.system(size: 64)).foregroundStyle(.green)
             Text("summary_title").font(.largeTitle.bold())
             Text("summary_count \(model.deletedCount)").font(.title2)
             Text("summary_size \(formatBytes(model.freedBytes))").font(.title3).foregroundStyle(.secondary)
+            if model.deletedCount > 0 { Button("premium_open") { openPremium() }.buttonStyle(.bordered) }
             Button("done") { model.acknowledgeSummary() }.buttonStyle(.borderedProminent)
         }.padding()
+    }
+}
+
+struct DailyLimitView: View {
+    let remaining: Int
+    let openPremium: () -> Void
+    let reviewSelection: () -> Void
+    let undo: () -> Void
+    let canUndo: Bool
+    @State private var showTomorrowMessage = false
+    var body: some View {
+        VStack(spacing: 18) {
+            Image(systemName: "hourglass").font(.system(size: 54)).foregroundStyle(.orange)
+            Text("daily_limit_title").font(.largeTitle.bold()).multilineTextAlignment(.center)
+            Text("daily_limit_message").font(.body).foregroundStyle(.secondary).multilineTextAlignment(.center)
+            Text("daily_limit_count \(remaining)").font(.caption).foregroundStyle(.tertiary)
+            Button("premium_open") { openPremium() }.buttonStyle(.borderedProminent)
+            Button("review_my_selection") { reviewSelection() }.buttonStyle(.bordered)
+            Button("undo") { undo() }.buttonStyle(.plain).disabled(!canUndo)
+        }.padding(28).frame(maxWidth: .infinity, maxHeight: .infinity)
+            .toolbar { Button("continue_tomorrow") { showTomorrowMessage = true } }
+            .alert("daily_limit_title", isPresented: $showTomorrowMessage) {
+                Button("ok", role: .cancel) { showTomorrowMessage = false }
+            } message: { Text("daily_limit_tomorrow_message") }
     }
 }
 
