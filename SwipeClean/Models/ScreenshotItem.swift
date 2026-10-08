@@ -16,4 +16,12 @@ enum SwipeDecision: Equatable { case keep, delete }
 struct DecisionRecord {
     let item: ScreenshotItem
     let decision: SwipeDecision
+    let assetIndex: Int
+
+    init(item: ScreenshotItem, decision: SwipeDecision, assetIndex: Int) {
+        self.item = item
+        self.decision = decision
+        self.assetIndex = assetIndex
+    }
 }
+
