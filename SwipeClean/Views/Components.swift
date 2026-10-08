@@ -19,5 +19,147 @@ struct PermissionView: View {
     }
 }
 
-struct Pho×~m¢G§²ÚîÆ­yÑ…Ñ”ÁÉ¥Ù…Ñ”Ù…ÈÍ¡½ÝU¹‘¼€ô™…±Í”((€€€Ù…È‰½‘äèÍ½µ”Y¥•Üì(€€€€€€€•½µ•ÑÉåI•…‘•Èì•½µ•ÑÉä¥¸(€€€€€€€€€€€YMÑ…¬¡ÍÁ…¥¹œè€ÄÐ¤ì(€€€€€€€€€€€€€€€!MÑ…¬ì(€€€€€€€€€€€€€€€€€€€AÉ½É•ÍÍY¥•Ü¡Ù…±Õ”è½Õ‰±”¡µ½‘•°¹ÕÉÉ•¹Ñ%¹‘•à¤°Ñ½Ñ…°è½Õ‰±”¡µ…à¡µ½‘•°¹ÅÕ•Õ”¹½Õ¹Ð°€Ä¤¤¤¹Ñ¥¹Ð ¹É••¸¤(€€€€€€€€€€€€€€€€€€€Q•áÐ¡µ½‘•°¹ÁÉ½É•ÍÍQ•áÐ¤¹™½¹Ð ¹…ÁÑ¥½¸¹µ½¹½ÍÁ…•‘¥¥Ð ¤¤(€€€€€€€€€€€€€€€ô¹Á…‘‘¥¹œ ¹¡½É¥é½¹Ñ…°¤(€€€€€€€€€€€€€€€!MÑ…¬ìQ•áÐ ‰p¡MÑÉ¥¹œ¡±½…±¥é•è€‰Ñ½}‘•±•Ñ”ˆ¤¤èp¡µ½‘•°¹‘•±•Ñ•%Ñ•µÌ¹½Õ¹Ð¤ƒ
-Üp¡™½Éµ…Ñ	åÑ•Ì¡µ½‘•°¹‘•±•Ñ•	åÑ•Ì¤¤ˆ¤¹™½¹Ð ¹…ÁÑ¥½¸¤ìMÁ…•È ¤ô(€€€€€€€€€€€€€€€€€€€€¹Á…‘‘¥¹œ ¹¡½É¥é½¹Ñ…°¤(€€€€€€€€€€€€€€€MÁ…•È¡µ¥¹1•¹Ñ è€À¤(€€€€€€€€€€€€€€€¥˜±•Ð¥Ñ•´€ôµ½‘•°¹ÕÉÉ•¹Ñ%Ñ•´ì(€€€€€€€€€€€€€€€€€€€MÉ••¹Í¡½Ñ…É‘Y¥•Ü¡¥Ñ•´è¥Ñ•´°¥µ…”è¥µ…”°‘É…œè‘É…œ°Í¥é”è•½µ•ÑÉä¹Í¥é”¤(€€€€€€€€€€€€€€€€€€€€€€€€¹™É…µ”¡µ…á]¥‘Ñ è€¹¥¹™¥¹¥Ñä°µ…á!•¥¡Ðè€¹¥¹™¥¹¥Ñä¤(€€€€€€€€€€€€€€€€€€€€€€€€¹½™™Í•Ð¡àè‘É…œ¹Ý¥‘Ñ °äè‘É…œ¹¡•¥¡Ð€¨€À¸ÄÔ¤(€€€€€€€€€€€€€€€€€€€€€€€€¹É½Ñ…Ñ¥½¹™™•Ð ¹‘•É••Ì¡½Õ‰±”¡‘É…œ¹Ý¥‘Ñ €¼€ÈÈ¤¤¤(€€€€€€€€€€€€€€€€€€€€€€€€¹•ÍÑÕÉ”¡É…•ÍÑÕÉ” ¤¹½¹¡…¹•ì‘É…œ€ô€À¹ÑÉ…¹Í±…Ñ¥½¸ô(€€€€€€€€€€€€€€€€€€€€€€€€€€€€¹½¹¹‘•ìÙ…±Õ”¥¸(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€±•ÐÑ¡É•Í¡½±€ô•½µ•ÑÉä¹Í¥é”¹Ý¥‘Ñ €¨€À¸Ì(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€¥˜Ù…±Õ”¹ÑÉ…¹Í±…Ñ¥½¸¹Ý¥‘Ñ €øÑ¡É•Í¡½±ì‘•¥‘” ¹­••À¤ô(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€•±Í”¥˜Ù…±Õ”¹ÑÉ…¹Í±…Ñ¥½¸¹Ý¥‘Ñ €ð€µÑ¡É•Í¡½±ì‘•¥‘” ¹‘•±•Ñ”¤ô(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€•±Í”ìÝ¥Ñ¡¹¥µ…Ñ¥½¸ ¹ÍÁÉ¥¹œ ¤¤ì‘É…œ€ô€¹é•É¼ôô(€€€€€€€€€€€€€€€€€€€€€€€€€€€ô¤(€€€€€€€€€€€€€€€€€€€€€€€€¹Ñ…Í¬¡¥è¥Ñ•´¹¥¤ì(€€€€€€€€€€€€€€€€€€€€€€€€€€€¥µ…”€ô…Ý…¥Ðµ½‘•°¹¥µ…”¡™½Èè¥Ñ•´°Í¥é”èM¥é”¡Ý¥‘Ñ è•½µ•ÑÉä¹Í¥é”¹Ý¥‘Ñ €¨U%MÉ••¸¹µ…¥¸¹Í…±”°¡•¥¡Ðè•½µ•ÑÉä¹Í¥é”¹¡•¥¡Ð€¨U%MÉ••¸¹µ…¥¸¹Í…±”¤¤(€€€€€€€€€€€€€€€€€€€€€€€€€€€µ½‘•°¹…¡•UÁ½µ¥¹œ¡Í¥é”èM¥é”¡Ý¥‘Ñ è•½µ•ÑÉä¹Í¥é”¹Ý¥‘Ñ €¨U%MÉ••¸¹µ…¥¸¹Í…±”°¡•¥¡Ðè•½µ•ÑÉä¹Í¥é”¹¡•¥¡Ð€¨U%MÉ••¸¹µ…¥¸¹Í…±”¤¤(€€€€€€€€€€€€€€€€€€€€€€€ô(€€€€€€€€€€€€€€€ô•±Í”ìAÉ½É•ÍÍY¥•Ü ¤ô(€€€€€€€€€€€€€€€MÁ…•È¡µ¥¹1•¹Ñ è€À¤(€€€€€€€€€€€€€€€!MÑ…¬¡ÍÁ…¥¹œè€ÈÐ¤ì(€€€€€€€€€€€€€€€€€€€	ÕÑÑ½¸ìµ½‘•°¹Õ¹‘¼ ¤ì¥µ…”€ô¹¥°ô±…‰•°èì1…‰•° ‰Õ¹‘¼ˆ°ÍåÍÑ•µ%µ…”è€‰…ÉÉ½Ü¹ÕÑÕÉ¸¹‰…­Ý…Éˆ¤ô¹‘¥Í…‰±• …µ½‘•°¹…¹U¹‘¼¤(€€€€€€€€€€€€€€€€€€€	ÕÑÑ½¸¡É½±”è€¹‘•ÍÑÉÕÑ¥Ù”¤ì‘•¥‘” ¹‘•±•Ñ”¤ô±…‰•°èì1…‰•° ‰‘•±•Ñ”ˆ°ÍåÍÑ•µ%µ…”è€‰áµ…É¬¹¥É±”¹™¥±°ˆ¤ô(€€€€€€€€€€€€€€€€€€€	ÕÑÑ½¸ì‘•¥‘” ¹­••À¤ô±…‰•°èì1…‰•° ‰­••Àˆ°ÍåÍÑ•µ%µ…”è€‰¡•­µ…É¬¹¥É±”¹™¥±°ˆ¤ô¹Ñ¥¹Ð ¹É••¸¤(€€€€€€€€€€€€€€€€€€€	ÕÑÑ½¸ìµ½‘•°¹™¥¹¥Í¡I•Ù¥•Ü ¤ô±…‰•°èìQ•áÐ ‰™¥¹¥Í ˆ¤ô(€€€€€€€€€€€€€€€ô¹‰ÕÑÑ½¹MÑå±” ¹‰½É‘•É•¤¹Á…‘‘¥¹œ ¹‰½ÑÑ½´°€à¤(€€€€€€€€€€€€€€€¥˜A!A¡½Ñ½1¥‰É…Éä¹…ÕÑ¡½É¥é…Ñ¥½¹MÑ…ÑÕÌ¡™½Èè€¹É•…‘]É¥Ñ”¤€ôô€¹±¥µ¥Ñ•ì(€€€€€€€€€€€€€€€€€€€A¡½Ñ½ÍM•ÑÑ¥¹Í	ÕÑÑ½¸ ¤¹™½¹Ð ¹…ÁÑ¥½¸¤(€€€€€€€€€€€€€€€ô(€€€€€€€€€€€ô(€€€€€€€€€€€€¹Á…‘‘¥¹œ ¹Ñ½À°€ÄÈ¤(€€€€€€€ô(€€€ô(€€€ÁÉ¥Ù…Ñ”™Õ¹Œ‘•¥‘”¡|‘•¥Í¥½¸èMÝ¥Á••¥Í¥½¸¤ì(€€€€€€€U%%µÁ…Ñ••‘‰…­•¹•É…Ñ½È¡ÍÑå±”è€¹µ•‘¥Õ´¤¹¥µÁ…Ñ=ÕÉÉ• ¤(€€€€€€€Ý¥Ñ¡¹¥µ…Ñ¥½¸ ¹ÍÁÉ¥¹œ ¤¤ìµ½‘•°¹‘•¥‘”¡‘•¥Í¥½¸¤ì‘É…œ€ô€¹é•É¼ì¥µ…”€ô¹¥°ô(€€€ô)ô()ÍÑÉÕÐMÉ••¹Í¡½Ñ…É‘Y¥•ÜèY¥•Üì(€€€±•Ð¥Ñ•´èMÉ••¹Í¡½Ñ%Ñ•´(€€€±•Ð¥µ…”èU%%µ…”ü(€€€±•Ð‘É…œèM¥é”(€€€±•ÐÍ¥é”èM¥é”(€€€Ù…È‰½‘äèÍ½µ”Y¥•Üì(€€€€€€€iMÑ…¬¡…±¥¹µ•¹Ðè€¹Ñ½À¤ì(€€€€€€€€€€€I½Õ¹‘•‘I•Ñ…¹±”¡½É¹•ÉI…‘¥ÕÌè€ÈÐ¤¹™¥±°¡½±½È¡Õ¥½±½Èè€¹Í•½¹‘…ÉåMåÍÑ•µ	…­É½Õ¹¤¤¹Í¡…‘½Ü¡É…‘¥ÕÌè€à¤(€€€€€€€€€€€¥˜±•Ð¥µ…”ì%µ…”¡Õ¥%µ…”è¥µ…”¤¹É•Í¥é…‰±” ¤¹Í…±•‘Q½¥Ð ¤¹±¥ÁM¡…Á”¡I½Õ¹‘•‘I•Ñ…¹±”¡½É¹•ÉI…‘¥ÕÌè€ÈÐ¤¤¹Á…‘‘¥¹œ à¤ô(€€€€€€€€€€€•±Í”ìAÉ½É•ÍÍY¥•Ü ¤¹™É…µ”¡µ…á]¥‘Ñ è€¹¥¹™¥¹¥Ñä°µ…á!•¥¡Ðè€¹¥¹™¥¹¥Ñä¤ô(€€€€€€€€€€€!MÑ…¬ì(€€€€€€€€€€€€€€€¥˜‘É…œ¹Ý¥‘Ñ €ø€ÈÀìÍÑ…µÀ ‰­••Àˆ°½±½Èè€¹É••¸°…¹±”è€´ÄÈ¤ìMÁ…•È ¤ô(€€€€€€€€€€€€€€€¥˜‘É…œ¹Ý¥‘Ñ €ð€´ÈÀìMÁ…•È ¤ìÍÑ…µÀ ‰‘•±•Ñ”ˆ°½±½Èè€¹É•°…¹±”è€ÄÈ¤ô(€€€€€€€€€€€ô¹Á…‘‘¥¹œ ÈÐ¤¹½Á…¥Ñä¡µ¥¸¡…‰Ì¡‘É…œ¹Ý¥‘Ñ ¤€¼€¡Í¥é”¹Ý¥‘Ñ €¨€À¸Ì¤°€Ä¤¤(€€€€€€€€€€€YMÑ…¬ìMÁ…•È ¤ì!MÑ…¬ìQ•áÐ¡¥Ñ•´¹É•…Ñ¥½¹…Ñ”ü¹™½Éµ…ÑÑ•¡‘…Ñ”è€¹…‰‰É•Ù¥…Ñ•°Ñ¥µ”è€¹½µ¥ÑÑ•¤€üü€ˆˆ¤ìMÁ…•È ¤ìQ•áÐ¡™½Éµ…Ñ	åÑ•Ì¡¥Ñ•´¹Í¥é•	åÑ•Ì¤¤ô¹™½¹Ð ¹…ÁÑ¥½¸¤¹Á…‘‘¥¹œ ÄÐ¤¹‰…­É½Õ¹ ¹Õ±ÑÉ…Q¡¥¹5…Ñ•É¥…°¤ô(€€€€€€€ô(€€€€€€€€¹±¥ÁM¡…Á”¡I½Õ¹‘•‘I•Ñ…¹±”¡½É¹•ÉI…‘¥ÕÌè€ÈÐ¤¤¹Á…‘‘¥¹œ ¹¡½É¥é½¹Ñ…°°€Äà¤(€€€ô(€€€ÁÉ¥Ù…Ñ”™Õ¹ŒÍÑ…µÀ¡|­•äè1½…±¥é•‘MÑÉ¥¹-•ä°½±½Èè½±½È°…¹±”è½Õ‰±”¤€´øÍ½µ”Y¥•ÜìQ•áÐ¡­•ä¤¹™½¹Ð ¹Ñ¥Ñ±”¹‰½± ¤¤¹Á…‘‘¥¹œ à¤¹½Ù•É±…ä¡I½Õ¹‘•‘I•Ñ…¹±”¡½É¹•ÉI…‘¥ÕÌè€à¤¹ÍÑÉ½­”¡½±½È°±¥¹•]¥‘Ñ è€Ð¤¤¹™½É•É½Õ¹‘MÑå±”¡½±½È¤¹É½Ñ…Ñ¥½¹™™•Ð ¹‘•É••Ì¡…¹±”¤¤ô)ô()ÍÑÉÕÐI•Ù¥•Ý•±•Ñ•Y¥•ÜèY¥•Üì(€€€	¥¹‘…‰±”Ù…Èµ½‘•°è±•…¹•ÉY¥•Ý5½‘•°(€€€ÁÉ¥Ù…Ñ”±•Ð½±Õµ¹Ì€ômÉ¥‘%Ñ•´ ¹…‘…ÁÑ¥Ù”¡µ¥¹¥µÕ´è€äÀ¤°ÍÁ…¥¹œè€à¥t(€€€Ù…È‰½‘äèÍ½µ”Y¥•Üì(€€€€€€€9…Ù¥…Ñ¥½¹MÑ…¬ì(€€€€€€€€€€€YMÑ…¬ì(€€€€€€€€€€€€€€€¥˜µ½‘•°¹‘•±•Ñ•%Ñ•µÌ¹¥ÍµÁÑäì½¹Ñ•¹ÑU¹…Ù…¥±…‰±•Y¥•Ü ‰¹½Ñ¡¥¹}Ñ½}‘•±•Ñ”ˆ°ÍåÍÑ•µ%µ…”è€‰¡•­µ…É¬¹¥É±”ˆ¤ô(€€€€€€€€€€€€€€€•±Í”ì(€€€€€€€€€€€€€€€€€€€Q•áÐ ‰É•Ù¥•Ý}Ý…É¹¥¹œˆ¤¹™½¹Ð ¹ÍÕ‰¡•…‘±¥¹”¤¹™½É•É½Õ¹‘MÑå±” ¹Í•½¹‘…Éä¤¹Á…‘‘¥¹œ ¤(€€€€€€€€€€€€€€€€€€€MÉ½±±Y¥•Üì1…éåYÉ¥¡½±Õµ¹Ìè½±Õµ¹Ì°ÍÁ…¥¹œè€à¤ì(€€€€€€€€€€€€€€€€€€€€€€€½É… ¡µ½‘•°¹‘•±•Ñ•%Ñ•µÌ¤ì¥Ñ•´¥¸(€€€€€€€€€€€€€€€€€€€€€€€€€€€I•Ù¥•ÝQ¡Õµ‰¹…¥°¡¥Ñ•´è¥Ñ•´¤¹½Ù•É±…ä¡…±¥¹µ•¹Ðè€¹Ñ½ÁQÉ…¥±¥¹œ¤ì(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€	ÕÑÑ½¸ìµ½‘•°¹É•µ½Ù•É½µ•±•Ñ”¡¥Ñ•´¤ô±…‰•°èì%µ…”¡ÍåÍÑ•µ9…µ”è€‰µ¥¹ÕÌ¹¥É±”¹™¥±°ˆ¤¹™½É•É½Õ¹‘MÑå±” ¹É•°€¹Ý¡¥Ñ”¤¹™½¹Ð ¹Ñ¥Ñ±”È¤ô¹Á…‘‘¥¹œ Ð¤¹…•ÍÍ¥‰¥±¥Ñå1…‰•° ‰É•µ½Ù•}™É½µ}‘•±•Ñ”ˆ¤(€€€€€€€€€€€€€€€€€€€€€€€€€€€ô(€€€€€€€€€€€€€€€€€€€€€€€ô(€€€€€€€€€€€€€€€€€€€ô¹Á…‘‘¥¹œ ¹¡½É¥é½¹Ñ…°¤ô(€€€€€€€€€€€€€€€ô(€€€€€€€€€€€€€€€!MÑ…¬ì(€€€€€€€€€€€€€€€€€€€	ÕÑÑ½¸ ‰‰…­}Ñ½}…É‘Ìˆ¤ìµ½‘•°¹É•ÍÕµ•MÝ¥Á¥¹œ ¤ô¹‰ÕÑÑ½¹MÑå±” ¹‰½É‘•É•¤(€€€€€€€€€€€€€€€€€€€	ÕÑÑ½¸ìQ…Í¬ì…Ý…¥Ðµ½‘•°¹½¹™¥Éµ•±•Ñ” ¤ôô±…‰•°èì¥˜µ½‘•°¹¥Í•±•Ñ¥¹œìAÉ½É•ÍÍY¥•Ü ¤ô•±Í”ìQ•áÐ ‰‘•±•Ñ•}½Õ¹Ðp¡µ½‘•°¹‘•±•Ñ•%Ñ•µÌ¹½Õ¹Ð¤ˆ¤ôô(€€€€€€€€€€€€€€€€€€€€€€€€¹‰ÕÑÑ½¹MÑå±” ¹‰½É‘•É•‘AÉ½µ¥¹•¹Ð¤¹Ñ¥¹Ð ¹É•¤¹‘¥Í…‰±•¡µ½‘•°¹‘•±•Ñ•%Ñ•µÌ¹¥ÍµÁÑäñðµ½‘•°¹¥Í•±•Ñ¥¹œ¤(€€€€€€€€€€€€€€€ô¹Á…‘‘¥¹œ ¤(€€€€€€€€€€€€€€€Q•áÐ ‰É••¹Ñ±å}‘•±•Ñ•‘}¹½Ñ”ˆ¤¹™½¹Ð ¹…ÁÑ¥½¸¤¹™½É•É½Õ¹‘MÑå±” ¹Í•½¹‘…Éä¤¹Á…‘‘¥¹œ ¹‰½ÑÑ½´°€à¤(€€€€€€€€€€€ô¹¹…Ù¥…Ñ¥½¹Q¥Ñ±” ‰É•Ù¥•Ý}Ñ¥Ñ±”ˆ¤(€€€€€€€ô(€€€ô)ô()ÍÑÉÕÐI•Ù¥•ÝQ¡Õµ‰¹…¥°èY¥•Üì(€€€±•Ð¥Ñ•´èMÉ••¹Í¡½Ñ%Ñ•´(€€€MÑ…Ñ”ÁÉ¥Ù…Ñ”Ù…È¥µ…”èU%%µ…”ü(€€€Ù…È‰½‘äèÍ½µ”Y¥•Üì(€€€€€€€É½ÕÀì¥˜±•Ð¥µ…”ì%µ…”¡Õ¥%µ…”è¥µ…”¤¹É•Í¥é…‰±” ¤¹Í…±•‘Q½¥±° ¤ô•±Í”ì½±½È¹É…ä¹½Á…¥Ñä À¸ÄÔ¤¹½Ù•É±…ä¡AÉ½É•ÍÍY¥•Ü ¤¤ôô(€€€€€€€€€€€€¹™É…µ”¡¡•¥¡Ðè€ÄÄÀ¤¹±¥ÁÁ• ¤¹±¥ÁM¡…Á”¡I½Õ¹‘•‘I•Ñ…¹±”¡½É¹•ÉI…‘¥ÕÌè€ÄÀ¤¤(€€€€€€€€€€€€¹Ñ…Í¬ì¥µ…”€ô…Ý…¥ÐA¡½Ñ½M•ÉÙ¥” ¤¹±½…‘%µ…”¡™½Èè¥Ñ•´¹…ÍÍ•Ð°Ñ…É•ÑM¥é”èM¥é”¡Ý¥‘Ñ è€ÈÈÀ°¡•¥¡Ðè€ÈÈÀ¤¤ô(€€€ô)ô()ÍÑÉÕÐMÕµµ…ÉåY¥•ÜèY¥•Üì(€€€	¥¹‘…‰±”Ù…Èµ½‘•°è±•…¹•ÉY¥•Ý5½‘•°(€€€Ù…È‰½‘äèÍ½µ”Y¥•Üì(€€€€€€€YMÑ…¬¡ÍÁ…¥¹œè€Äà¤ì(€€€€€€€€€€€%µ…”¡ÍåÍÑ•µ9…µ”è€‰¡•­µ…É¬¹¥É±”¹™¥±°ˆ¤¹™½¹Ð ¹ÍåÍÑ•´¡Í¥é”è€ØÐ¤¤¹™½É•É½Õ¹‘MÑå±” ¹É••¸¤(€€€€€€€€€€€Q•áÐ ‰ÍÕµµ…Éå}Ñ¥Ñ±”ˆ¤¹™½¹Ð ¹±…É•Q¥Ñ±”¹‰½± ¤¤(€€€€€€€€€€€Q•áÐ ‰ÍÕµµ…Éå}½Õ¹Ðp¡µ½‘•°¹‘•±•Ñ•‘½Õ¹Ð¤ˆ¤¹™½¹Ð ¹Ñ¥Ñ±”È¤(€€€€€€€€€€€Q•áÐ ‰ÍÕµµ…Éå}Í¥é”p¡™½Éµ…Ñ	åÑ•Ì¡µ½‘•°¹™É••‘	åÑ•Ì¤¤ˆ¤¹™½¹Ð ¹Ñ¥Ñ±”Ì¤¹™½É•É½Õ¹‘MÑå±” ¹Í•½¹‘…Éä¤(€€€€€€€€€€€	ÕÑÑ½¸ ‰‘½¹”ˆ¤ìµ½‘•°¹…­¹½Ý±•‘•MÕµµ…Éä ¤ô¹‰ÕÑÑ½¹MÑå±” ¹‰½É‘•É•‘AÉ½µ¥¹•¹Ð¤(€€€€€€€ô¹Á…‘‘¥¹œ ¤(€€€ô)ô()ÍÑÉÕÐµÁÑåMÑ…Ñ•Y¥•ÜèY¥•Üì(€€€±•ÐÉ•™É•Í è€ ¤€´øY½¥(€€€Ù…È‰½‘äèÍ½µ”Y¥•Üì(€€€€€€€½¹Ñ•¹ÑU¹…Ù…¥±…‰±•Y¥•Ü ‰•µÁÑå}Ñ¥Ñ±”ˆ°ÍåÍÑ•µ%µ…”è€‰ÍÁ…É­±•Ìˆ°‘•ÍÉ¥ÁÑ¥½¸èQ•áÐ ‰•µÁÑå}µ•ÍÍ…”ˆ¤¤(€€€€€€€€€€€€¹Ñ½½±‰…Èì	ÕÑÑ½¸ ‰É•™É•Í ˆ°…Ñ¥½¸èÉ•™É•Í ¤ô(€€€ô)ô()™Õ¹Œ™½Éµ…Ñ	åÑ•Ì¡|‰åÑ•Ìè%¹ÐØÐ¤€´øMÑÉ¥¹œì	åÑ•½Õ¹Ñ½Éµ…ÑÑ•È¹ÍÑÉ¥¹œ¡™É½µ	åÑ•½Õ¹Ðè‰åÑ•Ì°½Õ¹ÑMÑå±”è€¹™¥±”¤ô(
+struct PhotosSettingsButton: View {
+    var body: some View {
+        Button("edit_selection") {
+            guard let url = URL(string: UIApplication.openSettingsURLString) else { return }
+            UIApplication.shared.open(url)
+        }
+    }
+}
+
+struct CardStackView: View {
+    @Bindable var model: CleanerViewModel
+    @State private var drag: CGSize = .zero
+    @State private var image: UIImage?
+    @State private var showUndo = false
+
+    var body: some View {
+        GeometryReader { geometry in
+            VStack(spacing: 14) {
+                HStack {
+                    ProgressView(value: Double(model.currentIndex), total: Double(max(model.queue.count, 1))).tint(.green)
+                    Text(model.progressText).font(.caption.monospacedDigit())
+                }.padding(.horizontal)
+                HStack { Text("\(String(localized: "to_delete")): \(model.deleteItems.count) Â· \(formatBytes(model.deleteBytes))").font(.caption); Spacer() }
+                    .padding(.horizontal)
+                Spacer(minLength: 0)
+                if let item = model.currentItem {
+                    ScreenshotCardView(item: item, image: image, drag: drag, size: geometry.size)
+                        .frame(maxWidth: .infinity, maxHeight: .infinity)
+                        .offset(x: drag.width, y: drag.height * 0.15)
+                        .rotationEffect(.degrees(Double(drag.width / 22)))
+                        .gesture(DragGesture().onChanged { drag = $0.translation }
+                            .onEnded { value in
+                                let threshold = geometry.size.width * 0.3
+                                if value.translation.width > threshold { decide(.keep) }
+                                else if value.translation.width < -threshold { decide(.delete) }
+                                else { withAnimation(.spring()) { drag = .zero } }
+                            })
+                        .task(id: item.id) {
+                            image = await model.image(for: item, size: CGSize(width: geometry.size.width * UIScreen.main.scale, height: geometry.size.height * UIScreen.main.scale))
+                            model.cacheUpcoming(size: CGSize(width: geometry.size.width * UIScreen.main.scale, height: geometry.size.height * UIScreen.main.scale))
+                        }
+                } else { ProgressView() }
+                Spacer(minLength: 0)
+                HStack(spacing: 24) {
+                    Button { model.undo(); image = nil } label: { Label("undo", systemImage: "arrow.uturn.backward") }.disabled(!model.canUndo)
+                    Button(role: .destructive) { decide(.delete) } label: { Label("delete", systemImage: "xmark.circle.fill") }
+                    Button { decide(.keep) } label: { Label("keep", systemImage: "checkmark.circle.fill") }.tint(.green)
+                    Button { model.finishReview() } label: { Text("finish") }
+                }.buttonStyle(.bordered).padding(.bottom, 8)
+                if PHPhotoLibrary.authorizationStatus(for: .readWrite) == .limited {
+                    PhotosSettingsButton().font(.caption)
+                }
+            }
+            .padding(.top, 12)
+        }
+    }
+    private func decide(_ decision: SwipeDecision) {
+        UIImpactFeedbackGenerator(style: .medium).impactOccurred()
+        withAnimation(.spring()) { model.decide(decision); drag = .zero; image = nil }
+    }
+}
+
+struct ScreenshotCardView: View {
+    let item: ScreenshotItem
+    let image: UIImage?
+    let drag: CGSize
+    let size: CGSize
+    var body: some View {
+        ZStack(alignment: .top) {
+            RoundedRectangle(cornerRadius: 24).fill(Color(uiColor: .secondarySystemBackground)).shadow(radius: 8)
+            if let image { Image(uiImage: image).resizable().scaledToFit().clipShape(RoundedRectangle(cornerRadius: 24)).padding(8) }
+            else { ProgressView().frame(maxWidth: .infinity, maxHeight: .infinity) }
+            HStack {
+                if drag.width > 20 { stamp("keep", color: .green, angle: -12); Spacer() }
+                if drag.width < -20 { Spacer(); stamp("delete", color: .red, angle: 12) }
+            }.padding(24).opacity(min(abs(drag.width) / (size.width * 0.3), 1))
+            VStack { Spacer(); HStack { Text(item.creationDate?.formatted(date: .abbreviated, time: .omitted) ?? ""); Spacer(); Text(formatBytes(item.sizeBytes)) }.font(.caption).padding(14).background(.ultraThinMaterial) }
+        }
+        .clipShape(RoundedRectangle(cornerRadius: 24)).padding(.horizontal, 18)
+    }
+    private func stamp(_ key: LocalizedStringKey, color: Color, angle: Double) -> some View { Text(key).font(.title.bold()).padding(8).overlay(RoundedRectangle(cornerRadius: 8).stroke(color, lineWidth: 4)).foregroundStyle(color).rotationEffect(.degrees(angle)) }
+}
+
+struct ReviewDeleteView: View {
+    @Bindable var model: CleanerViewModel
+    private let columns = [GridItem(.adaptive(minimum: 90), spacing: 8)]
+    var body: some View {
+        NavigationStack {
+            VStack {
+                if model.deleteItems.isEmpty { ContentUnavailableView("nothing_to_delete", systemImage: "checkmark.circle") }
+                else {
+                    Text("review_warning").font(.subheadline).foregroundStyle(.secondary).padding()
+                    ScrollView { LazyVGrid(columns: columns, spacing: 8) {
+                        ForEach(model.deleteItems) { item in
+                            ReviewThumbnail(item: item).overlay(alignment: .topTrailing) {
+                                Button { model.removeFromDelete(item) } label: { Image(systemName: "minus.circle.fill").foregroundStyle(.red, .white).font(.title2) }.padding(4).accessibilityLabel("remove_from_delete")
+                            }
+                        }
+                    }.padding(.horizontal) }
+                }
+                HStack {
+                    Button("back_to_cards") { model.resumeSwiping() }.buttonStyle(.bordered)
+                    Button { Task { await model.confirmDelete() } } label: { if model.isDeleting { ProgressView() } else { Text("delete_count \(model.deleteItems.count)") } }
+                        .buttonStyle(.borderedProminent).tint(.red).disabled(model.deleteItems.isEmpty || model.isDeleting)
+                }.padding()
+                Text("recently_deleted_note").font(.caption).foregroundStyle(.secondary).padding(.bottom, 8)
+            }.navigationTitle("review_title")
+        }
+    }
+}
+
+struct ReviewThumbnail: View {
+    let item: ScreenshotItem
+    @State private var image: UIImage?
+    var body: some View {
+        Group { if let image { Image(uiImage: image).resizable().scaledToFill() } else { Color.gray.opacity(0.15).overlay(ProgressView()) } }
+            .frame(height: 110).clipped().clipShape(RoundedRectangle(cornerRadius: 10))
+            .task { image = await PhotoService().loadImage(for: item.asset, targetSize: CGSize(width: 220, height: 220)) }
+    }
+}
+
+struct SummaryView: View {
+    @Bindable var model: CleanerViewModel
+    var body: some View {
+        VStack(spacing: 18) {
+            Image(systemName: "checkmark.circle.fill").font(.system(size: 64)).foregroundStyle(.green)
+            Text("summary_title").font(.largeTitle.bold())
+            Text("summary_count \(model.deletedCount)").font(.title2)
+            Text("summary_size \(formatBytes(model.freedBytes))").font(.title3).foregroundStyle(.secondary)
+            Button("done") { model.acknowledgeSummary() }.buttonStyle(.borderedProminent)
+        }.padding()
+    }
+}
+
+struct EmptyStateView: View {
+    let refresh: () -> Void
+    var body: some View {
+        ContentUnavailableView("empty_title", systemImage: "sparkles", description: Text("empty_message"))
+            .toolbar { Button("refresh", action: refresh) }
+    }
+}
+
+func formatBytes(_ bytes: Int64) -> String { ByteCountFormatter.string(fromByteCount: bytes, countStyle: .file) }
+
