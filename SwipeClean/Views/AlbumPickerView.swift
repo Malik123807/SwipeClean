@@ -6,6 +6,8 @@ struct AlbumPickerView: View {
     @Bindable var model: AlbumPickerViewModel
     let select: (CleanSource, String?) -> Void
     let openPaywall: () -> Void
+    @State private var albumAwaitingConfirmation: AlbumSummary?
+    @State private var showAlbumSafetyWarning = false
 
     private var smartSources: [AlbumSummary] { model.albums.filter(\.isSmartAlbum) }
     private var userAlbums: [AlbumSummary] { model.albums.filter { !$0.isSmartAlbum } }
@@ -37,8 +39,7 @@ struct AlbumPickerView: View {
                 } else {
                     ForEach(userAlbums) { album in
                         Button {
-                            if model.isLocked(album.source) { openPaywall() }
-                            else { select(album.source, album.title) }
+                            open(album)
                         } label: {
                             AlbumRow(album: album, isLocked: model.isLocked(album.source), isLoadingSize: model.loadingSizeIDs.contains(album.id), sizeUnavailable: model.failedSizeIDs.contains(album.id))
                         }
@@ -51,7 +52,23 @@ struct AlbumPickerView: View {
         .listStyle(.insetGrouped)
         .navigationTitle("album_picker_title")
         .toolbar { ToolbarItem(placement: .topBarTrailing) { if model.isLoading { ProgressView() } } }
+        .alert("album_safety_title", isPresented: $showAlbumSafetyWarning) {
+            Button("cancel", role: .cancel) { albumAwaitingConfirmation = nil }
+            Button("album_safety_continue") {
+                guard let album = albumAwaitingConfirmation else { return }
+                UserDefaults.standard.set(true, forKey: "albumSafetyAcknowledged.\(album.id)")
+                select(album.source, album.title)
+                albumAwaitingConfirmation = nil
+            }
+        } message: { Text("album_safety_message") }
         .task { if model.albums.isEmpty { await model.load() } }
+    }
+
+    private func open(_ album: AlbumSummary) {
+        if model.isLocked(album.source) { openPaywall(); return }
+        let key = "albumSafetyAcknowledged.\(album.id)"
+        if UserDefaults.standard.bool(forKey: key) { select(album.source, album.title) }
+        else { albumAwaitingConfirmation = album; showAlbumSafetyWarning = true }
     }
 
     @ViewBuilder
