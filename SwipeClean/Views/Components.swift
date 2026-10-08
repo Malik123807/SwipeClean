@@ -43,9 +43,9 @@ struct CardStackView: View {
                 HStack {
                     VStack(alignment: .leading, spacing: 2) {
                         Text(model.sourceTitle).font(.headline).lineLimit(1)
-                        Text("source_item_count \(model.queue.count)").font(.caption2).foregroundStyle(.secondary)
+                        Text("source_item_count \(model.queueCount)").font(.caption2).foregroundStyle(.secondary)
                     }
-                    ProgressView(value: Double(model.currentIndex), total: Double(max(model.queue.count, 1))).tint(.green)
+                    ProgressView(value: Double(model.reviewedCount), total: Double(max(model.queueCount, 1))).tint(.green)
                     Text(model.progressText).font(.caption.monospacedDigit())
                     Menu {
                         ForEach(SortOrder.allCases) { order in
@@ -74,7 +74,10 @@ struct CardStackView: View {
                     .padding(.horizontal)
                 Spacer(minLength: 0)
                 if let item = model.currentItem {
-                    ScreenshotCardView(item: item, image: image, drag: drag, size: geometry.size)
+                    Group {
+                        if item.asset.mediaType == .video { VideoCardContent(item: item) }
+                        else { ScreenshotCardView(item: item, image: image, drag: drag, size: geometry.size) }
+                    }
                         .frame(maxWidth: .infinity, maxHeight: .infinity)
                         .offset(x: drag.width, y: drag.height * 0.15)
                         .rotationEffect(.degrees(Double(drag.width / 22)))
@@ -86,7 +89,7 @@ struct CardStackView: View {
                                 else { withAnimation(.spring()) { drag = .zero } }
                             })
                         .task(id: item.id) {
-                            image = await model.image(for: item, size: CGSize(width: geometry.size.width * UIScreen.main.scale, height: geometry.size.height * UIScreen.main.scale))
+                            image = item.asset.mediaType == .video ? nil : await model.image(for: item, size: CGSize(width: geometry.size.width * UIScreen.main.scale, height: geometry.size.height * UIScreen.main.scale))
                             model.cacheUpcoming(size: CGSize(width: geometry.size.width * UIScreen.main.scale, height: geometry.size.height * UIScreen.main.scale))
                         }
                 } else { ProgressView() }
@@ -137,15 +140,25 @@ struct ScreenshotCardView: View {
 
 struct ReviewDeleteView: View {
     @Bindable var model: CleanerViewModel
+    @State private var previewItem: ScreenshotItem?
+    @State private var showLargeDeleteConfirmation = false
     private let columns = [GridItem(.adaptive(minimum: 90), spacing: 8)]
     var body: some View {
         VStack {
                 if model.deleteItems.isEmpty { ContentUnavailableView("nothing_to_delete", systemImage: "checkmark.circle") }
                 else {
-                    Text("review_warning").font(.subheadline).foregroundStyle(.secondary).padding()
+                    Text("review_source_warning").font(.subheadline).foregroundStyle(.secondary).padding()
+                    if case .album = model.activeSource {
+                        Picker("delete_mode", selection: $model.deleteMode) {
+                            ForEach(DeleteMode.allCases) { mode in Text(LocalizedStringKey(mode.titleKey)).tag(mode) }
+                        }
+                        .pickerStyle(.menu).padding(.horizontal)
+                    }
+                    Text(model.deleteMode == .removeFromAlbumOnly ? "review_album_warning \(model.deleteItems.count)" : "review_library_warning \(model.deleteItems.count)")
+                        .font(.caption).foregroundStyle(.secondary).multilineTextAlignment(.center).padding(.horizontal)
                     ScrollView { LazyVGrid(columns: columns, spacing: 8) {
                         ForEach(model.deleteItems) { item in
-                            ReviewThumbnail(item: item).overlay(alignment: .topTrailing) {
+                            ReviewThumbnail(item: item).onTapGesture { previewItem = item }.overlay(alignment: .topTrailing) {
                                 Button { model.removeFromDelete(item) } label: { Image(systemName: "minus.circle.fill").foregroundStyle(.red, .white).font(.title2) }.padding(4).accessibilityLabel("remove_from_delete")
                             }
                         }
@@ -153,11 +166,27 @@ struct ReviewDeleteView: View {
                 }
                 HStack {
                     Button("back_to_cards") { model.resumeSwiping() }.buttonStyle(.bordered)
-                    Button { Task { await model.confirmDelete() } } label: { if model.isDeleting { ProgressView() } else { Text("delete_count \(model.deleteItems.count)") } }
-                        .buttonStyle(.borderedProminent).tint(.red).disabled(model.deleteItems.isEmpty || model.isDeleting)
+                    Button(action: requestDelete) {
+                        if model.isDeleting { ProgressView() }
+                        else { Text("\(String(localized: String.LocalizationValue(model.deleteMode.titleKey))) (\(model.deleteItems.count))") }
+                    }
+                    .buttonStyle(.borderedProminent).tint(.red).disabled(model.deleteItems.isEmpty || model.isDeleting)
                 }.padding()
-                Text("recently_deleted_note").font(.caption).foregroundStyle(.secondary).padding(.bottom, 8)
+                Text(model.deleteMode == .removeFromAlbumOnly ? "remove_album_note" : "recently_deleted_note")
+                    .font(.caption).foregroundStyle(.secondary).padding(.bottom, 8)
         }.navigationTitle("review_title")
+            .fullScreenCover(item: $previewItem) { item in
+                ReviewPreviewView(item: item) { model.removeFromDelete(item); previewItem = nil }
+            }
+            .alert("delete_large_title", isPresented: $showLargeDeleteConfirmation) {
+                Button("cancel", role: .cancel) { }
+                Button("delete_large_confirm", role: .destructive) { Task { await model.confirmDelete() } }
+            } message: { Text("delete_large_message \(model.deleteItems.count)") }
+    }
+
+    private func requestDelete() {
+        if model.deleteItems.count >= 200 { showLargeDeleteConfirmation = true }
+        else { Task { await model.confirmDelete() } }
     }
 }
 
@@ -178,7 +207,9 @@ struct SummaryView: View {
         VStack(spacing: 18) {
             Image(systemName: "checkmark.circle.fill").font(.system(size: 64)).foregroundStyle(.green)
             Text("summary_title").font(.largeTitle.bold())
-            Text("summary_count \(model.deletedCount)").font(.title2)
+            Text(model.deleteMode == .removeFromAlbumOnly ? "summary_removed_count \(model.deletedCount)" : "summary_count \(model.deletedCount)").font(.title2)
+            Text(model.deleteMode == .removeFromAlbumOnly ? "summary_removed_from_album \(model.sourceTitle)" : "summary_removed_from_library \(model.sourceTitle)")
+                .font(.subheadline).foregroundStyle(.secondary).multilineTextAlignment(.center)
             Text("summary_size \(formatBytes(model.freedBytes))").font(.title3).foregroundStyle(.secondary)
             if model.deletedCount > 0 { Button("premium_open") { openPremium() }.buttonStyle(.bordered) }
             Button("done") { model.acknowledgeSummary() }.buttonStyle(.borderedProminent)
