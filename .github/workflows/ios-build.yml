@@ -19,6 +19,7 @@ jobs:
       - name: Build for iOS without code signing
         run: >-
           xcodebuild
+          -quiet
           -project SwipeClean.xcodeproj
           -scheme SwipeClean
           -sdk iphoneos
@@ -36,3 +37,4 @@ jobs:
           name: SwipeClean-unsigned-ios
           path: SwipeClean-unsigned-ios.zip
           if-no-files-found: error
+
