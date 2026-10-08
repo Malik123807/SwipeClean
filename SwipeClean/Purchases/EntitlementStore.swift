@@ -17,13 +17,13 @@ final class EntitlementStore {
 
     private static let premiumCacheKey = "premiumEntitlementCache.v1"
 
-    init(service: PurchaseServicing = PurchaseService(), defaults: UserDefaults = .standard) {
-        self.service = service
+    init(service: PurchaseServicing? = nil, defaults: UserDefaults = .standard) {
+        self.service = service ?? PurchaseService()
         self.defaults = defaults
         self.isPremium = defaults.bool(forKey: Self.premiumCacheKey)
         self.activeProductID = defaults.string(forKey: "premiumProductIDCache.v1")
         self.expirationDate = defaults.object(forKey: "premiumExpirationCache.v1") as? Date
-        transactionTask = service.listenForTransactions { [weak self] in
+        transactionTask = self.service.listenForTransactions { [weak self] in
             await self?.refreshEntitlement()
         }
         Task { await refreshEntitlement() }
