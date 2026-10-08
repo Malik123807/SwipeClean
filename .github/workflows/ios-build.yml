@@ -1,0 +1,38 @@
+name: Unsigned iOS build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Build for iOS without code signing
+        run: >-
+          xcodebuild
+          -project SwipeClean.xcodeproj
+          -scheme SwipeClean
+          -sdk iphoneos
+          -configuration Debug
+          -derivedDataPath build/DerivedData
+          CODE_SIGNING_ALLOWED=NO
+          build
+
+      - name: Package app bundle
+        run: ditto -c -k --sequesterRsrc --keepParent build/DerivedData/Build/Products/Debug-iphoneos/SwipeClean.app SwipeClean-unsigned-ios.zip
+
+      - name: Upload unsigned app artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: SwipeClean-unsigned-ios
+          path: SwipeClean-unsigned-ios.zip
+          if-no-files-found: error

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>NSPhotoLibraryUsageDescription</key><string>We need access to list screenshots and delete them only with your confirmation. / Ekran görüntülerini listeleyip yalnızca onayınla silebilmek için fotoğraflarına erişmem gerekiyor.</string>
+<key>NSPhotoLibraryAddUsageDescription</key><string>SwipeClean does not add photos to your library.</string>
+<key>UILaunchScreen</key><dict/>
+<key>UIApplicationSceneManifest</key><dict><key>UIApplicationSupportsMultipleScenes</key><false/></dict>
+</dict></plist>

@@ -1,0 +1,32 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "allow_photos" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Allow Photo Access" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Fotoğraf Erişimine İzin Ver" } } } },
+    "back_to_cards" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Back to cards" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Kartlara dön" } } } },
+    "delete" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Delete" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Sil" } } } },
+    "delete_count %lld" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Delete (%lld)" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Sil (%lld)" } } } },
+    "delete_error" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Deletion was cancelled or failed. Your selection is still here; you can try again." } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Silme iptal edildi veya başarısız oldu. Seçimin korunuyor; yeniden deneyebilirsin." } } } },
+    "done" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Done" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Bitti" } } } },
+    "edit_selection" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Edit Photo Selection" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Fotoğraf Seçimini Düzenle" } } } },
+    "empty_message" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "There are no screenshots left to review." } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Gözden geçirilecek ekran görüntüsü kalmadı." } } } },
+    "empty_title" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Your gallery is tidy" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Galerin tertemiz" } } } },
+    "finish" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Finish" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Bitir" } } } },
+    "keep" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Keep" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Sakla" } } } },
+    "limited_message" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "SwipeClean can only show screenshots included in your selected photos." } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "SwipeClean yalnızca seçtiğin fotoğraflardaki ekran görüntülerini gösterebilir." } } } },
+    "nothing_to_delete" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Nothing selected for deletion" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Silmek için seçilen öğe yok" } } } },
+    "open_settings" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Open Settings" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Ayarları Aç" } } } },
+    "permission_message" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Allow photo access to review your screenshots. Nothing is deleted without your confirmation." } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Ekran görüntülerini incelemek için fotoğraf erişimine izin ver. Onayın olmadan hiçbir şey silinmez." } } } },
+    "permission_title" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Clean up screenshots" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Ekran görüntülerini temizle" } } } },
+    "refresh" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Refresh" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Yenile" } } } },
+    "remove_from_delete" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Keep this screenshot" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Bu ekran görüntüsünü sakla" } } } },
+    "review_title" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Review deletion" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Silinecekleri incele" } } } },
+    "review_warning" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Review these screenshots before deleting." } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Silmeden önce ekran görüntülerini gözden geçir." } } } },
+    "recently_deleted_note" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Deleted photos go to Recently Deleted in Photos." } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Silinen fotoğraflar Fotoğraflar'daki Son Silinenler'e taşınır." } } } },
+    "summary_count %lld" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "%lld screenshots deleted" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "%lld ekran görüntüsü silindi" } } } },
+    "summary_size %@" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "%@ freed (estimated)" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "%@ alan açıldı (tahmini)" } } } },
+    "summary_title" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "All done!" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Temizlik tamamlandı!" } } } },
+    "to_delete" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "To delete" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Silinecek" } } } },
+    "undo" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Undo" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Geri al" } } } }
+  },
+  "version" : "1.0"
+}
