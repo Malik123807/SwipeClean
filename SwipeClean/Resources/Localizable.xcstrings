@@ -1157,14 +1157,14 @@
       "localizations": {
         "en": {
           "stringUnit": {
-            "value": "Close",
-            "state": "translated"
+            "state": "translated",
+            "value": "Close"
           }
         },
         "tr": {
           "stringUnit": {
-            "value": "Kapat",
-            "state": "translated"
+            "state": "translated",
+            "value": "Kapat"
           }
         }
       }
@@ -1901,6 +1901,374 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld öğe"
+          }
+        }
+      }
+    },
+    "video_pause": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pause video"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Videoyu duraklat"
+          }
+        }
+      }
+    },
+    "video_play": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Play video"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Videoyu oynat"
+          }
+        }
+      }
+    },
+    "video_unavailable": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video unavailable"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video açılamıyor"
+          }
+        }
+      }
+    },
+    "video_unavailable_detail": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This video could not be loaded. You can skip it."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu video yüklenemedi. Atlayabilirsin."
+          }
+        }
+      }
+    },
+    "video_loading": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading video…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video yükleniyor…"
+          }
+        }
+      }
+    },
+    "video_muted": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muted preview"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sessiz önizleme"
+          }
+        }
+      }
+    },
+    "review_preview_title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preview"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Önizleme"
+          }
+        }
+      }
+    },
+    "delete_mode": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cleanup action"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temizleme işlemi"
+          }
+        }
+      }
+    },
+    "review_library_warning %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld items will be deleted from your library and stay in Recently Deleted for 30 days."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld öğe galerinden silinecek ve Son Silinenler’de 30 gün kalacak."
+          }
+        }
+      }
+    },
+    "review_album_warning %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld items will be removed from this album and remain in your library."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld öğe bu albümden çıkarılacak ve galerinde kalacak."
+          }
+        }
+      }
+    },
+    "delete_large_title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirm large cleanup"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Çok sayıda öğeyi onayla"
+          }
+        }
+      }
+    },
+    "delete_large_message %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You are about to clean up %lld items. Review the selection before continuing."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld öğeyi temizlemek üzeresin. Devam etmeden önce seçimini gözden geçir."
+          }
+        }
+      }
+    },
+    "delete_large_confirm": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean up items"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öğeleri temizle"
+          }
+        }
+      }
+    },
+    "album_safety_title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review personal memories"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kişisel anıları gözden geçir"
+          }
+        }
+      }
+    },
+    "album_safety_message": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This album may contain personal photos and memories. Review every item before confirming cleanup."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu albüm kişisel fotoğraflar ve anılar içerebilir. Temizlemeyi onaylamadan önce tüm öğeleri gözden geçir."
+          }
+        }
+      }
+    },
+    "album_safety_continue": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Devam et"
+          }
+        }
+      }
+    },
+    "remove_album_note": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "These items stay in your photo library."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu öğeler fotoğraf galerinde kalır."
+          }
+        }
+      }
+    },
+    "summary_removed_from_album %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Removed from album: %@"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Albümden çıkarıldı: %@"
+          }
+        }
+      }
+    },
+    "summary_removed_from_library %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cleaned from: %@"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temizlenen kaynak: %@"
+          }
+        }
+      }
+    },
+    "album_unavailable": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This album is no longer available."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu albüm artık kullanılamıyor."
+          }
+        }
+      }
+    },
+    "album_remove_unsupported": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photos does not allow removing items from this album."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotoğraflar bu albümden öğe çıkarmaya izin vermiyor."
+          }
+        }
+      }
+    },
+    "review_source_warning": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review every selected photo or video before continuing."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Devam etmeden önce seçilen her fotoğrafı veya videoyu gözden geçir."
+          }
+        }
+      }
+    },
+    "summary_removed_count %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld items cleaned"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld öğe temizlendi"
           }
         }
       }
