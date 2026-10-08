@@ -26,11 +26,13 @@ final class CleanupHistoryStore {
 
     init(defaults: UserDefaults = .standard) {
         self.defaults = defaults
+        let loadedSessions: [CleanupSession]
         if let data = defaults.data(forKey: key), let saved = try? JSONDecoder().decode([CleanupSession].self, from: data) {
-            sessions = saved.sorted { $0.date > $1.date }
-        } else { sessions = [] }
-        totalDeletedCount = defaults.object(forKey: "cleanupHistoryTotalCount.v1") as? Int ?? sessions.reduce(0) { $0 + $1.deletedCount }
-        totalFreedBytes = defaults.object(forKey: "cleanupHistoryTotalBytes.v1") as? Int64 ?? sessions.reduce(0) { $0 + $1.freedBytes }
+            loadedSessions = saved.sorted { $0.date > $1.date }
+        } else { loadedSessions = [] }
+        sessions = loadedSessions
+        totalDeletedCount = defaults.object(forKey: "cleanupHistoryTotalCount.v1") as? Int ?? loadedSessions.reduce(0) { $0 + $1.deletedCount }
+        totalFreedBytes = defaults.object(forKey: "cleanupHistoryTotalBytes.v1") as? Int64 ?? loadedSessions.reduce(0) { $0 + $1.freedBytes }
     }
 
     func record(deletedCount: Int, freedBytes: Int64, date: Date = .now) {
