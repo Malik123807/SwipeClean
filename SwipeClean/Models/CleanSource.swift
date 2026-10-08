@@ -7,24 +7,24 @@ enum CleanSource: Hashable, Identifiable {
 
     var id: String {
         switch self {
-        case .screenshots: "smart:screenshots"
-        case .album(let id): "album:\(id)"
-        case .videos: "smart:videos"
+        case .screenshots: return "smart:screenshots"
+        case .album(let id): return "album:\(id)"
+        case .videos: return "smart:videos"
         }
     }
 
     var titleKey: String {
         switch self {
-        case .screenshots: "source_screenshots"
-        case .album: "source_album"
-        case .videos: "source_videos"
+        case .screenshots: return "source_screenshots"
+        case .album: return "source_album"
+        case .videos: return "source_videos"
         }
     }
 
     var requiresPremium: Bool {
         switch self {
-        case .screenshots: false
-        case .album, .videos: true
+        case .screenshots: return false
+        case .album, .videos: return true
         }
     }
 }
@@ -37,9 +37,9 @@ enum SortOrder: String, CaseIterable, Identifiable {
     var id: Self { self }
     var titleKey: String {
         switch self {
-        case .newest: "sort_newest"
-        case .oldest: "sort_oldest"
-        case .largest: "sort_largest"
+        case .newest: return "sort_newest"
+        case .oldest: return "sort_oldest"
+        case .largest: return "sort_largest"
         }
     }
     var requiresPremium: Bool { self == .largest }
@@ -52,8 +52,8 @@ enum DeleteMode: String, CaseIterable, Identifiable {
     var id: Self { self }
     var titleKey: String {
         switch self {
-        case .deleteFromLibrary: "delete_from_library"
-        case .removeFromAlbumOnly: "remove_from_album"
+        case .deleteFromLibrary: return "delete_from_library"
+        case .removeFromAlbumOnly: return "remove_from_album"
         }
     }
 }
