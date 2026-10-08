@@ -136,7 +136,7 @@ final class CleanerViewModel {
         let assets = photoService.fetchAssets(for: .screenshots, sort: .newest, on: nil)
         savedScreenshots = []
         assets.enumerateObjects { asset, _, _ in
-            if keptStore.isKept(asset.localIdentifier) { savedScreenshots.append(makeItem(for: asset)) }
+            if self.keptStore.isKept(asset.localIdentifier) { self.savedScreenshots.append(self.makeItem(for: asset)) }
         }
     }
     private func makeItem(for asset: PHAsset) -> ScreenshotItem {
