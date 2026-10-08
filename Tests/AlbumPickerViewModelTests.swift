@@ -41,5 +41,6 @@ private final class AlbumListingServiceStub: AlbumListingServicing {
     func authorizationStatus() -> PHAuthorizationStatus { status }
     func fetchAlbumSummaries() async -> [AlbumSummary] { albums }
     func estimateBytes(for source: CleanSource) async -> Int64? { 1234 }
+    func observeLibraryChanges(_ handler: @escaping () -> Void) { }
 }
 
