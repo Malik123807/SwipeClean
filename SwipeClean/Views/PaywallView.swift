@@ -28,6 +28,9 @@ struct PaywallView: View {
 
                     VStack(alignment: .leading, spacing: 14) {
                         PremiumFeatureRow(title: "premium_feature_unlimited", symbol: "infinity")
+                        PremiumFeatureRow(title: "premium_feature_albums", symbol: "rectangle.stack")
+                        PremiumFeatureRow(title: "premium_feature_videos", symbol: "video")
+                        PremiumFeatureRow(title: "premium_feature_largest", symbol: "arrow.down.to.line")
                         PremiumFeatureRow(title: "premium_feature_filters", symbol: "calendar")
                         PremiumFeatureRow(title: "premium_feature_saved", symbol: "bookmark")
                         PremiumFeatureRow(title: "premium_feature_stats", symbol: "chart.bar")
