@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "SwipeClean Expo",
+    "slug": "swipeclean-expo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.malik.swipeclean.expo",
+      "permissions": ["READ_MEDIA_IMAGES", "READ_MEDIA_VISUAL_USER_SELECTED"]
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.malik.swipeclean.expo",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Ekran görüntülerini listeleyip senin onayınla silebilmek için fotoğraflarına erişmem gerekiyor.",
+        "NSPhotoLibraryAddUsageDescription": "SwipeClean fotoğraflarına yeni içerik eklemez."
+      }
+    },
+    "plugins": [
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Ekran görüntülerini listeleyip senin onayınla silebilmek için fotoğraflarına erişmem gerekiyor.",
+          "savePhotosPermission": false,
+          "granularPermissions": ["photo"]
+        }
+      ]
+    ]
+  }
+}
+

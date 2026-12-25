@@ -1,0 +1,54 @@
+{
+  "identifier" : "0B7A4D58-8F41-4A2B-93C8-32EF861F2A7D",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "199.99",
+      "familyShareable" : false,
+      "internalID" : "A2137A95-61E5-4EC4-92F6-CB8DF2A8B441",
+      "localizations" : [
+        { "description" : "Unlimited SwipeClean Premium for one year", "displayName" : "SwipeClean Premium Yearly", "locale" : "en_US" },
+        { "description" : "Bir yıl boyunca sınırsız SwipeClean Premium", "displayName" : "SwipeClean Premium Yıllık", "locale" : "tr_TR" }
+      ],
+      "productID" : "com.malik.swipeclean.premium.yearly",
+      "referenceName" : "SwipeClean Premium Yearly",
+      "recurringSubscriptionPeriod" : "P1Y",
+      "subscriptionGroupID" : "D40EA362-8F02-4D3B-AD36-A8614DFF8C25",
+      "type" : "AutoRenewableSubscription"
+    },
+    {
+      "displayPrice" : "499.99",
+      "familyShareable" : false,
+      "internalID" : "B5F287C7-75D7-4A9A-8647-2DF08804917C",
+      "localizations" : [
+        { "description" : "One-time purchase for unlimited SwipeClean Premium", "displayName" : "SwipeClean Premium Lifetime", "locale" : "en_US" },
+        { "description" : "Tek seferlik satın alımla sınırsız SwipeClean Premium", "displayName" : "SwipeClean Premium Ömür Boyu", "locale" : "tr_TR" }
+      ],
+      "productID" : "com.malik.swipeclean.premium.lifetime",
+      "referenceName" : "SwipeClean Premium Lifetime",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_applicationInternalID" : "",
+    "_developerTeamID" : "",
+    "_failTransactionsEnabled" : false,
+    "_locale" : "tr_TR",
+    "_storefront" : "TUR",
+    "_timeRate" : 0
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "D40EA362-8F02-4D3B-AD36-A8614DFF8C25",
+      "localizations" : [
+        { "description" : "SwipeClean Premium aboneliği", "displayName" : "SwipeClean Premium", "locale" : "tr_TR" },
+        { "description" : "SwipeClean Premium subscription", "displayName" : "SwipeClean Premium", "locale" : "en_US" }
+      ],
+      "name" : "SwipeClean Premium",
+      "subscriptions" : [ "com.malik.swipeclean.premium.yearly" ],
+      "suppressPromotionalPurchase" : false
+    }
+  ],
+  "version" : { "major" : 3, "minor" : 0 }
+}
+

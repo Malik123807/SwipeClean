@@ -1,32 +1,2327 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "allow_photos" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Allow Photo Access" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Fotoğraf Erişimine İzin Ver" } } } },
-    "back_to_cards" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Back to cards" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Kartlara dön" } } } },
-    "delete" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Delete" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Sil" } } } },
-    "delete_count %lld" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Delete (%lld)" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Sil (%lld)" } } } },
-    "delete_error" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Deletion was cancelled or failed. Your selection is still here; you can try again." } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Silme iptal edildi veya başarısız oldu. Seçimin korunuyor; yeniden deneyebilirsin." } } } },
-    "done" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Done" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Bitti" } } } },
-    "edit_selection" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Manage Photo Access in Settings" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Fotoğraf Erişimini Ayarlarda Yönet" } } } },
-    "empty_message" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "There are no screenshots left to review." } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Gözden geçirilecek ekran görüntüsü kalmadı." } } } },
-    "empty_title" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Your gallery is tidy" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Galerin tertemiz" } } } },
-    "finish" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Finish" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Bitir" } } } },
-    "keep" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Keep" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Sakla" } } } },
-    "limited_message" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "SwipeClean can only show screenshots included in your selected photos." } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "SwipeClean yalnızca seçtiğin fotoğraflardaki ekran görüntülerini gösterebilir." } } } },
-    "nothing_to_delete" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Nothing selected for deletion" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Silmek için seçilen öğe yok" } } } },
-    "open_settings" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Open Settings" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Ayarları Aç" } } } },
-    "permission_message" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Allow photo access to review your screenshots. Nothing is deleted without your confirmation." } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Ekran görüntülerini incelemek için fotoğraf erişimine izin ver. Onayın olmadan hiçbir şey silinmez." } } } },
-    "permission_title" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Clean up screenshots" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Ekran görüntülerini temizle" } } } },
-    "refresh" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Refresh" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Yenile" } } } },
-    "remove_from_delete" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Keep this screenshot" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Bu ekran görüntüsünü sakla" } } } },
-    "review_title" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Review deletion" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Silinecekleri incele" } } } },
-    "review_warning" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Review these screenshots before deleting." } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Silmeden önce ekran görüntülerini gözden geçir." } } } },
-    "recently_deleted_note" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Deleted photos go to Recently Deleted in Photos." } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Silinen fotoğraflar Fotoğraflar'daki Son Silinenler'e taşınır." } } } },
-    "summary_count %lld" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "%lld screenshots deleted" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "%lld ekran görüntüsü silindi" } } } },
-    "summary_size %@" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "%@ freed (estimated)" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "%@ alan açıldı (tahmini)" } } } },
-    "summary_title" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "All done!" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Temizlik tamamlandı!" } } } },
-    "to_delete" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "To delete" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Silinecek" } } } },
-    "undo" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Undo" } }, "tr" : { "stringUnit" : { "state" : "translated", "value" : "Geri al" } } } }
+  "sourceLanguage": "en",
+  "strings": {
+    "allow_photos": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow Photo Access"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotoğraf Erişimine İzin Ver"
+          }
+        }
+      }
+    },
+    "back_to_cards": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back to cards"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kartlara dön"
+          }
+        }
+      }
+    },
+    "delete": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sil"
+          }
+        }
+      }
+    },
+    "delete_count %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete (%lld)"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sil (%lld)"
+          }
+        }
+      }
+    },
+    "delete_error": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deletion was cancelled or failed. Your selection is still here; you can try again."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Silme iptal edildi veya başarısız oldu. Seçimin korunuyor; yeniden deneyebilirsin."
+          }
+        }
+      }
+    },
+    "done": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bitti"
+          }
+        }
+      }
+    },
+    "edit_selection": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manage Photo Access in Settings"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotoğraf Erişimini Ayarlarda Yönet"
+          }
+        }
+      }
+    },
+    "empty_message": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "There are no screenshots left to review."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gözden geçirilecek ekran görüntüsü kalmadı."
+          }
+        }
+      }
+    },
+    "empty_title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your gallery is tidy"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Galerin tertemiz"
+          }
+        }
+      }
+    },
+    "finish": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finish"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bitir"
+          }
+        }
+      }
+    },
+    "keep": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sakla"
+          }
+        }
+      }
+    },
+    "limited_message": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SwipeClean can only show screenshots included in your selected photos."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SwipeClean yalnızca seçtiğin fotoğraflardaki ekran görüntülerini gösterebilir."
+          }
+        }
+      }
+    },
+    "nothing_to_delete": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing selected for deletion"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Silmek için seçilen öğe yok"
+          }
+        }
+      }
+    },
+    "open_settings": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ayarları Aç"
+          }
+        }
+      }
+    },
+    "permission_message": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow photo access to review your screenshots. Nothing is deleted without your confirmation."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ekran görüntülerini incelemek için fotoğraf erişimine izin ver. Onayın olmadan hiçbir şey silinmez."
+          }
+        }
+      }
+    },
+    "permission_title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean up screenshots"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ekran görüntülerini temizle"
+          }
+        }
+      }
+    },
+    "refresh": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yenile"
+          }
+        }
+      }
+    },
+    "remove_from_delete": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep this screenshot"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu ekran görüntüsünü sakla"
+          }
+        }
+      }
+    },
+    "review_title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review deletion"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Silinecekleri incele"
+          }
+        }
+      }
+    },
+    "review_warning": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review these screenshots before deleting."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Silmeden önce ekran görüntülerini gözden geçir."
+          }
+        }
+      }
+    },
+    "recently_deleted_note": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deleted photos go to Recently Deleted in Photos."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Silinen fotoğraflar Fotoğraflar'daki Son Silinenler'e taşınır."
+          }
+        }
+      }
+    },
+    "summary_count %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld screenshots deleted"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld ekran görüntüsü silindi"
+          }
+        }
+      }
+    },
+    "summary_size %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ freed (estimated)"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ alan açıldı (tahmini)"
+          }
+        }
+      }
+    },
+    "summary_title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All done!"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temizlik tamamlandı!"
+          }
+        }
+      }
+    },
+    "to_delete": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To delete"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Silinecek"
+          }
+        }
+      }
+    },
+    "undo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geri al"
+          }
+        }
+      }
+    },
+    "app_version": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Sürüm",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Version",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "daily_limit_count": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Bugün kalan kaydırma: %lld",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "%lld swipes left today",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "daily_limit_message": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Şimdiye kadar seçtiklerini inceleyip silebilirsin. Yarın devam et veya sınırsız temizliği aç.",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "You can review and delete the screenshots you already selected. Come back tomorrow or unlock unlimited cleanup.",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "daily_limit_title": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Bugünkü ücretsiz kaydırma hakkın doldu",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Today's free swipes are used",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "legal_section": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Yasal",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Legal",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "manage_subscription": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Aboneliği yönet",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Manage subscription",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "month_short": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "ay",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "month",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "ok": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Tamam",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "OK",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "premium_active": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Aktif",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Active",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "premium_badge": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "PREMIUM",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "PREMIUM",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "premium_continue": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Devam et",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Continue",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "premium_feature_filters": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Ekran görüntülerini tarihe göre filtrele",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Filter screenshots by date",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "premium_feature_saved": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Sakladığın ekran görüntülerini yönet",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Review your saved screenshots",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "premium_feature_stats": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Temizlik geçmişini ve istatistikleri gör",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "See your cleanup history and stats",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "premium_feature_unlimited": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unlimited swipe cleanup"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sınırsız kaydırarak temizleme"
+          }
+        }
+      }
+    },
+    "premium_inactive": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Ücretsiz plan",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Free plan",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "premium_lifetime": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Ömür boyu",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Lifetime",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "premium_load_error": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Planlar yüklenemedi. Bağlantını kontrol edip tekrar dene.",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Couldn't load plans. Check your connection and try again.",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "premium_loading": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Planlar yükleniyor…",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Loading plans…",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "premium_notice_title": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "SwipeClean Premium",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "SwipeClean Premium",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "premium_open": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Premium'u keşfet",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Explore Premium",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "premium_popular": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "POPÜLER",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "POPULAR",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "premium_products_unavailable": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Planlar şu anda kullanılamıyor. Daha sonra tekrar dene.",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Plans aren't available right now. Try again later.",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "premium_renewal_date": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Yenileme / bitiş tarihi",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Renewal / expiry date",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "premium_renewal_terms": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "value": "Yearly subscription renews automatically unless cancelled at least 24 hours before the current period ends. Your Apple Account is charged for renewal within 24 hours before the period ends. Manage it in Settings > Apple Account > Subscriptions.",
+            "state": "translated"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "value": "Yıllık abonelik, dönem bitiminden en az 24 saat önce iptal edilmezse otomatik yenilenir. Dönem bitmeden önceki 24 saat içinde Apple Hesabından ücret alınır. Ayarlar > Apple Hesabı > Abonelikler bölümünden yönetebilirsin.",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "premium_section": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "SwipeClean Premium",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "SwipeClean Premium",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "premium_status": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Plan durumu",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Plan status",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "premium_subtitle": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unlock every album, videos and large-file sorting."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tüm albümleri, videoları ve boyuta göre sıralamayı aç."
+          }
+        }
+      }
+    },
+    "premium_subtitle_with_space": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You have freed %@. Unlock every album, videos and large-file sorting."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Şimdiye kadar %@ alan açtın. Tüm albümleri, videoları ve boyuta göre sıralamayı aç."
+          }
+        }
+      }
+    },
+    "premium_title": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Sınırsız temizle",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Clean without limits",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "premium_yearly": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Yıllık",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Yearly",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "privacy_policy": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Gizlilik Politikası",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Privacy Policy",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "privacy_policy_body": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "SwipeClean fotoğraf arşivini cihazında işler. Fotoğraflar ve ekran görüntüleri SwipeClean sunucularına yüklenmez veya gönderilmez. Uygulama içi satın almaları Apple yönetir. Fotoğraf erişimini istediğin zaman Ayarlar'dan kaldırabilirsin.",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "SwipeClean processes your photo library on your device. Photos and screenshots are not uploaded or sent to SwipeClean servers. In-app purchases are handled by Apple. You can revoke photo access at any time in Settings.",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "privacy_policy_heading": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "SwipeClean'de gizlilik",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Privacy at SwipeClean",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "purchase_pending": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Satın alma onay bekliyor. Apple onayladığında Premium açılacak.",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Your purchase is waiting for approval. Premium will unlock when Apple confirms it.",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "purchase_verification_error": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Apple bu satın almayı doğrulayamadı. Lütfen yeniden dene.",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Apple couldn't verify this purchase. Please try again.",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "restore_empty": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Bu Apple Hesabında geri yüklenecek bir satın alma bulunamadı.",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "No previous purchases were found for this Apple Account.",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "restore_purchases": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Satın alımları geri yükle",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Restore purchases",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "restore_success": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Premium satın alımın geri yüklendi.",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Your Premium purchase has been restored.",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "review_my_selection": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Bugünkü seçimimi incele",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Review today's selection",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "settings_title": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Ayarlar",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Settings",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "terms_of_use": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Kullanım Koşulları",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Terms of Use",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "retry": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Yeniden dene",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Try again",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "premium_one_time": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "value": "one time",
+            "state": "translated"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "value": "tek seferlik",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "premium_per_year": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "value": "per year",
+            "state": "translated"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "value": "yılda",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "error_title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "value": "Error",
+            "state": "translated"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "value": "Hata",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "close": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kapat"
+          }
+        }
+      }
+    },
+    "apply": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Uygula",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Apply",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "cancel": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Vazgeç",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Cancel",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "clear_filter": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Tarih filtresini kaldır",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Clear date filter",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "date_filter": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Tarihe göre filtrele",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Filter by date",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "date_filter_active": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Tarih filtresi açık",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Date filter active",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "date_unknown": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Tarih bilinmiyor",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Date unavailable",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "filter_date": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Tarih",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Date",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "filter_empty_message": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Bu tarihte ekran görüntüsü bulunamadı.",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "No screenshots were found for this date.",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "filter_empty_title": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Bu tarihte ekran görüntüsü yok",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "No screenshots for this date",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "filter_enabled": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Tek bir güne göre filtrele",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Filter by one day",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "filter_note": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Tarih filtresi kaydırmaya başlamadan önce kullanılabilir. Tüm ekran görüntülerine dönmek için filtreyi kaldır.",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "The date filter is available before you start swiping. Clear it to see all screenshots again.",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "filter_title": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Tarih seç",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Choose a date",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "history_empty": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Temizlik oturumların burada görünecek.",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Your cleanup sessions will appear here.",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "history_section": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Oturumlar",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Sessions",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "premium_features_section": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Premium araçları",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Premium tools",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "saved_empty_message": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Sakla olarak işaretlediğin ekran görüntüleri burada listelenir.",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Screenshots you mark to keep will be listed here.",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "saved_empty_title": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Saklanan ekran görüntüsü yok",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "No saved screenshots",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "saved_title": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Saklananlar",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Saved screenshots",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "stats_title": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Temizlik geçmişi",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Cleanup history",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "stats_total_deleted": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Silinen ekran görüntüsü",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Screenshots deleted",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "stats_total_freed": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Tahmini toplam açılan alan",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Total estimated space freed",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "stats_total_section": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Tüm zamanlar",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "All time",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "remove_saved": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "value": "Saklananlardan çıkar",
+            "state": "translated"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "value": "Remove from saved",
+            "state": "translated"
+          }
+        }
+      }
+    },
+    "continue_tomorrow": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yarın devam et"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue tomorrow"
+          }
+        }
+      }
+    },
+    "daily_limit_tomorrow_message": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu oturumdaki seçimlerin korunuyor. SwipeClean'i kapatıp yarın yeniden açtığında 30 ücretsiz kaydırma hakkın olacak."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your selection is kept for this session. Close SwipeClean and return tomorrow for 30 more free swipes."
+          }
+        }
+      }
+    },
+    "album_picker_title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose an album"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Albüm seç"
+          }
+        }
+      }
+    },
+    "source_quick_access": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quick access"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hızlı erişim"
+          }
+        }
+      }
+    },
+    "source_screenshots": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screenshots"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ekran Görüntüleri"
+          }
+        }
+      }
+    },
+    "source_album": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Album"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Albüm"
+          }
+        }
+      }
+    },
+    "source_videos": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Videos"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Videolar"
+          }
+        }
+      }
+    },
+    "album_asset_count %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld items"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld öğe"
+          }
+        }
+      }
+    },
+    "album_list_title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your albums"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Albümlerin"
+          }
+        }
+      }
+    },
+    "loading_albums": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading albums…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Albümler yükleniyor…"
+          }
+        }
+      }
+    },
+    "albums_empty_title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No albums found"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Albüm bulunamadı"
+          }
+        }
+      }
+    },
+    "albums_empty_body": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "User albums with removable items will appear here."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İçerikleri çıkarılabilen kullanıcı albümleri burada görünür."
+          }
+        }
+      }
+    },
+    "limited_album_banner": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limited photo access is on"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sınırlı fotoğraf erişimi açık"
+          }
+        }
+      }
+    },
+    "limited_album_banner_detail": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To see all your albums, allow full photo access in Settings."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tüm albümlerini görmek için Ayarlar’dan tam fotoğraf erişimi ver."
+          }
+        }
+      }
+    },
+    "calculating_size": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calculating size…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Boyut hesaplanıyor…"
+          }
+        }
+      }
+    },
+    "size_unavailable": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Size unavailable"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Boyut alınamadı"
+          }
+        }
+      }
+    },
+    "sort_newest": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Newest first"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En yeni önce"
+          }
+        }
+      }
+    },
+    "sort_oldest": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oldest first"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En eski önce"
+          }
+        }
+      }
+    },
+    "sort_largest": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Largest first"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En büyük önce"
+          }
+        }
+      }
+    },
+    "delete_from_library": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete from library"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Galeriden sil"
+          }
+        }
+      }
+    },
+    "remove_from_album": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove from album"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Albümden çıkar"
+          }
+        }
+      }
+    },
+    "sort_order": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sort order"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sıralama"
+          }
+        }
+      }
+    },
+    "source_item_count %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld items"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld öğe"
+          }
+        }
+      }
+    },
+    "video_pause": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pause video"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Videoyu duraklat"
+          }
+        }
+      }
+    },
+    "video_play": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Play video"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Videoyu oynat"
+          }
+        }
+      }
+    },
+    "video_unavailable": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video unavailable"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video açılamıyor"
+          }
+        }
+      }
+    },
+    "video_unavailable_detail": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This video could not be loaded. You can skip it."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu video yüklenemedi. Atlayabilirsin."
+          }
+        }
+      }
+    },
+    "video_loading": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading video…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video yükleniyor…"
+          }
+        }
+      }
+    },
+    "video_muted": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muted preview"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sessiz önizleme"
+          }
+        }
+      }
+    },
+    "review_preview_title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preview"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Önizleme"
+          }
+        }
+      }
+    },
+    "delete_mode": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cleanup action"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temizleme işlemi"
+          }
+        }
+      }
+    },
+    "review_library_warning %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld items will be deleted from your library and stay in Recently Deleted for 30 days."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld öğe galerinden silinecek ve Son Silinenler’de 30 gün kalacak."
+          }
+        }
+      }
+    },
+    "review_album_warning %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld items will be removed from this album and remain in your library."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld öğe bu albümden çıkarılacak ve galerinde kalacak."
+          }
+        }
+      }
+    },
+    "delete_large_title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirm large cleanup"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Çok sayıda öğeyi onayla"
+          }
+        }
+      }
+    },
+    "delete_large_message %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You are about to clean up %lld items. Review the selection before continuing."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld öğeyi temizlemek üzeresin. Devam etmeden önce seçimini gözden geçir."
+          }
+        }
+      }
+    },
+    "delete_large_confirm": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean up items"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öğeleri temizle"
+          }
+        }
+      }
+    },
+    "album_safety_title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review personal memories"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kişisel anıları gözden geçir"
+          }
+        }
+      }
+    },
+    "album_safety_message": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This album may contain personal photos and memories. Review every item before confirming cleanup."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu albüm kişisel fotoğraflar ve anılar içerebilir. Temizlemeyi onaylamadan önce tüm öğeleri gözden geçir."
+          }
+        }
+      }
+    },
+    "album_safety_continue": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Devam et"
+          }
+        }
+      }
+    },
+    "remove_album_note": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "These items stay in your photo library."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu öğeler fotoğraf galerinde kalır."
+          }
+        }
+      }
+    },
+    "summary_removed_from_album %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Removed from album: %@"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Albümden çıkarıldı: %@"
+          }
+        }
+      }
+    },
+    "summary_removed_from_library %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cleaned from: %@"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temizlenen kaynak: %@"
+          }
+        }
+      }
+    },
+    "album_unavailable": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This album is no longer available."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu albüm artık kullanılamıyor."
+          }
+        }
+      }
+    },
+    "album_remove_unsupported": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photos does not allow removing items from this album."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotoğraflar bu albümden öğe çıkarmaya izin vermiyor."
+          }
+        }
+      }
+    },
+    "review_source_warning": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review every selected photo or video before continuing."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Devam etmeden önce seçilen her fotoğrafı veya videoyu gözden geçir."
+          }
+        }
+      }
+    },
+    "summary_removed_count %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld items cleaned"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld öğe temizlendi"
+          }
+        }
+      }
+    },
+    "premium_feature_albums": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean any album: WhatsApp, Instagram and your own"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WhatsApp, Instagram ve kendi albümlerin dahil tüm albümleri temizle"
+          }
+        }
+      }
+    },
+    "premium_feature_videos": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review and clean videos with silent previews"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Videoları sessiz önizlemeyle gözden geçir ve temizle"
+          }
+        }
+      }
+    },
+    "premium_feature_largest": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sort by file size and start with the largest"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dosya boyutuna göre sırala, en büyüklerden başla"
+          }
+        }
+      }
+    }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }
+
